@@ -47,7 +47,10 @@ main { display: block }
 .reading-actions { margin-top: 20px }
 .skip-reading { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px }
 .reading summary, .more > summary { cursor: pointer }
-#panel-metodologi { margin-top: 12px }
+#panel-metodologi > summary { list-style: none; display: block }
+#panel-metodologi > summary::-webkit-details-marker { display: none }
+#panel-metodologi[open] { flex-basis: 100% }
+#panel-metodologi[open] > summary { width: fit-content }
 .reading-body { margin-top: 32px; padding-top: 32px; border-top: 1px solid var(--ink) }
 .reading-body > *, .chapter-body { max-width: 74ch }
 .reading-subtitle { font: 500 1.25rem/1.4 var(--head) }
@@ -124,7 +127,7 @@ fieldset { min-width: 0; margin: 0 }
 .tab[aria-pressed='true'] { background: var(--pick); border-color: var(--ink); font-weight: 500 }
 
 /* Pembuka */
-.editor { border-top: 1px solid var(--ink) }
+.editor { border-top: 1px solid var(--ink); min-height: 100vh }
 .stage { padding-block: var(--section); scroll-margin-top: 0 }
 .stage + .stage { border-top: 1px solid var(--ink) }
 .hero { display: grid; gap: 32px }

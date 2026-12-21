@@ -39,8 +39,8 @@ function start(): void {
   toggle.id = 'tombol-metodologi'
   mainBody.id = 'isi-metodologi'
   const mainPanel = makePanel(toggle, mainBody, (open) => { const s = document.createElement('span'); s.ariaHidden = 'true'; s.textContent = `${sign(open)} `; toggle.replaceChildren(s, `${open ? 'Tutup' : 'Buka'} metodologi`) })
-  actions.prepend(toggle)
-  main.replaceWith(mainBody)
+  main.replaceWith(toggle)
+  actions.after(mainBody)
 
   const chapters = new Map<string, Panel>()
   for (const d of mainBody.querySelectorAll<HTMLDetailsElement>('details.chapter')) {

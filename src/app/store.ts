@@ -234,6 +234,7 @@ export async function finishEngines(): Promise<Finding[]> {
     const started = performance.now()
     const out = await checker.run(snapshot, { brokenAssets: get().brokenAssets })
     if (out.status === 'cancelled') { set({ exportStatus: 'idle', exportNote: 'Pemeriksaan dibatalkan.' }); return [] }
+    performance.measure('periksa-lengkap', { start: started, end: performance.now() })
     diagnostics.note('finalize', { ms: Math.round(performance.now() - started), via: out.via })
     const now = get().project
     if (now.id !== snapshot.id || now.revision !== snapshot.revision) { set({ exportStatus: get().document ? 'stale' : 'idle', exportNote: 'Isi berubah, periksa kembali.' }); return [] }

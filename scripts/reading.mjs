@@ -79,19 +79,19 @@ export function renderReading(doc) {
     if (Number(m[1]) < first || Number(m[2]) > last) throw new Error('Peta isi menunjuk bab yang tidak ada')
     return `<a href="#bab-${pad(m[1])}">${esc(textOf(c))}</a>`
   }
-  const foot = (next) => `<nav class="chapter-end" aria-label="Lanjutan"><a href="#daftar-bab">Daftar bab</a>${next ? `<a href="#${next.id}">Bab berikutnya</a>` : ''}<a href="#tujuan">Langsung susun PRD</a></nav>`
+  const foot = (next) => `<div class="chapter-end"><a href="#daftar-bab">Daftar bab</a>${next ? `<a href="#${next.id}">Bab berikutnya</a>` : ''}<a href="#tujuan">Langsung susun PRD</a></div>`
   const panel = (ch, next, label) => `<details class="chapter" id="${ch.id}"><summary><h3>${label}<span class="chapter-title">${esc(ch.title)}</span></h3></summary><div class="chapter-body">${renderNodes(ch.nodes, { shift: 1 })}${foot(next)}</div></details>`
   const all = [...doc.chapters, doc.closing]
   return `<section id="metodologi" class="reading" aria-labelledby="judul-metodologi">
 <h2 id="judul-metodologi" tabindex="-1">${esc(doc.title)}</h2>
 <p class="reading-intro">${INTRO}</p>
-<div class="reading-actions"><a class="skip-reading" href="#tujuan">Langsung susun PRD ↓</a><span id="reading-resume"></span></div>
-<details id="panel-metodologi"><summary>Buka metodologi</summary><div class="reading-body">
+<div class="reading-actions"><details id="panel-metodologi"><summary class="button"><span aria-hidden="true">+ </span>Buka metodologi</summary><div class="reading-body">
 <p class="reading-subtitle">${esc(doc.subtitle)}</p>
 <div class="reading-preface">${renderNodes(doc.preface, { shift: 0, cell: mapCell })}</div>
 <div class="chapter-tools" id="chapter-tools"></div>
 <details class="chapter-index" id="daftar-bab"><summary>Daftar bab</summary><ol>${doc.chapters.map((c) => `<li><a href="#${c.id}">${esc(c.title)}</a></li>`).join('')}</ol><p><a href="#${doc.closing.id}">${esc(doc.closing.title)}</a></p></details>
 ${all.map((c, i) => panel(c, all[i + 1], c.no ? `<span class="chapter-no">${c.no}</span> ` : '')).join('\n')}
 </div></details>
+<a class="skip-reading" href="#tujuan">Langsung susun PRD ↓</a><span id="reading-resume"></span></div>
 </section>`
 }

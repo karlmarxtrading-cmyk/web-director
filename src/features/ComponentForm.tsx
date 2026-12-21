@@ -30,9 +30,9 @@ export function ComponentForm({ component: c, number }: { component: Component; 
   return (
     <section className={`component${c.active ? '' : ' off'}${open ? ' open' : ''}`}>
       <h4>
-        <button type="button" id={`h-${c.id}`} className="component-head" aria-expanded={open} aria-controls={`isi-${c.id}`} aria-label={`${number ?? ''}${number ? ', ' : ''}${c.label}, ${status}`} onClick={() => toggleIn('openComponents', c.id)}>
-          <span className="num" aria-hidden="true">{number ?? '–'}</span>
-          <span className="component-name">{c.label || contract.name}</span>
+        <button type="button" id={`h-${c.id}`} className="component-head" aria-expanded={open} aria-controls={`isi-${c.id}`} onClick={() => toggleIn('openComponents', c.id)}>
+          <span className="num">{number ?? '–'}</span>{' '}
+          <span className="component-name">{c.label || contract.name}</span>{' '}
           <span className={`state ${gaps.length === 0 && c.active ? 'ok' : ''}`}>{status}</span>
         </button>
       </h4>

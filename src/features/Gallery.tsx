@@ -29,7 +29,7 @@ function Card({ t, reason, wide, selected, onPick }: { t: TemplateDef; reason: s
       <p>{t.fits} · {t.tradeoff}</p>
       {reason && <p className="reason">{reason}</p>}
       <details className="more" onToggle={(e) => setAsText(e.currentTarget.open)}><summary>Baca susunannya</summary><p>{t.composition}</p><p>{t.mobile}</p><ul>{t.slots.map((s) => <li key={s.key}>{s.name}{s.optional ? ' (opsional)' : ''}</li>)}</ul></details>
-      <button type="button" className="button" disabled={broken || (failing && !asText)} aria-pressed={selected} aria-label={`${selected ? 'Dipilih' : 'Pilih'} desain ${t.name}`} onClick={onPick}>{selected ? <><span aria-hidden="true">✓ </span>Dipilih</> : 'Pilih desain ini'}</button>
+      <button type="button" className="button" disabled={broken || (failing && !asText)} aria-pressed={selected} onClick={onPick}>{selected ? <><span aria-hidden="true">✓ </span>Dipilih<span className="sr">, desain {t.name}</span></> : <>Pilih desain<span className="sr"> {t.name}</span></>}</button>
       {failing && !asText && <p className="hint">Buka “Baca susunannya” untuk memilih lewat uraian teks.</p>}
     </li>
   )
