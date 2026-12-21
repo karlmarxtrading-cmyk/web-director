@@ -278,6 +278,7 @@ dd { margin: 0 }
 .site-footer { max-width: 1280px; margin: 0 auto; padding: 24px var(--gutter); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; border-top: 1px solid var(--line) }
 
 @media (max-width: 639px) {
+  .brand img { width: 28px; height: 28px }
   .bottom-bar p { flex-basis: 100%; font-size: .9375rem }
   .bottom-bar .button { margin-left: auto }
   .menu { position: static }

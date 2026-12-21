@@ -148,7 +148,7 @@ export function RestoreFile() {
           <Picture id="state-recovery" className="state-art" />
           <p><strong>{result.project.name}</strong>, {result.project.pageOrder.length} halaman, revisi {result.project.revision}.</p>
           {result.migration.length > 0 && <><p>Berkas ini dari versi lama. Yang akan disesuaikan pada salinan:</p><ul>{result.migration.map((m) => <li key={m}>{m}</li>)}</ul><button type="button" className="button quiet" onClick={() => blobExporter.save('cadangan-asli.director.json', result.original, 'application/json')}>Simpan berkas asli</button></>}
-          <button type="button" className="button" onClick={() => { void adopt(result.project).then(() => { close(); later('judul-tujuan') }) }}>Buka sebagai salinan baru</button>
+          <button type="button" className="button" onClick={() => { void adopt(result.project).then((ok) => { close(); if (ok) later('judul-tujuan') }) }}>Buka sebagai salinan baru</button>
         </div>}
       </div>
     </section>

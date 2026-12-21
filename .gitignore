@@ -20,3 +20,4 @@ private/
 !examples/*.director.json
 test-results/
 playwright-report/
+public/licenses.txt

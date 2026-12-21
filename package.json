@@ -9,7 +9,7 @@
     "npm": ">=10"
   },
   "scripts": {
-    "generate": "node scripts/generate.mjs",
+    "generate": "node scripts/generate.mjs && node scripts/licenses.mjs",
     "predev": "npm run generate",
     "dev": "vite --host 127.0.0.1",
     "lint": "eslint . --max-warnings 0",
@@ -19,7 +19,7 @@
     "test:integration": "npm run generate && vitest run --project integration",
     "test:golden": "npm run generate && vitest run --project golden",
     "build": "npm run validate:content && vite build",
-    "verify:dist": "node scripts/verify-dist.mjs",
+    "verify:dist": "node scripts/verify-dist.mjs --write",
     "preview": "node scripts/serve-dist.mjs",
     "test:e2e": "playwright test --project=chromium",
     "test:e2e:all": "playwright test --project=chromium --project=firefox --project=webkit",

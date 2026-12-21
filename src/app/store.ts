@@ -32,6 +32,8 @@ export interface WorkState {
   document: PrdDocument | null
   downloadNote: string
   notice: string
+  /** proyek:revisi terakhir yang diunduh sebagai cadangan. */
+  backedUp: string
   /** Desain yang berkasnya tidak cocok dengan manifest. */
   brokenAssets: string[]
 }
@@ -39,7 +41,7 @@ export interface WorkState {
 /** State kerja tunggal. State presentasi berada di ui.ts. */
 export const useWork = create<WorkState>()(() => ({
   boot: 'loading', heads: [], project: createProject(randomId()), save: 'new', storedRevision: null, history: { past: [], future: [], group: null, at: 0 },
-  exportStatus: 'idle', exportNote: '', document: null, downloadNote: '', notice: '', brokenAssets: [],
+  exportStatus: 'idle', exportNote: '', document: null, downloadNote: '', notice: '', backedUp: '', brokenAssets: [],
 }))
 const set = useWork.setState
 const get = useWork.getState
@@ -75,6 +77,21 @@ export async function boot(make: () => ProjectRepository = () => new DexieReposi
 
 const fresh = { exportStatus: 'idle' as const, exportNote: '', document: null, downloadNote: '', history: { past: [], future: [], group: null, at: 0 } }
 
+/** Pekerjaan yang belum tersimpan hanya boleh ditinggalkan setelah revisi itu dicadangkan. */
+const mayLeave = (): boolean => {
+  const { project: p, backedUp } = get()
+  if (!saver.hasPending || backedUp === `${p.id}:${p.revision}`) return true
+  notify('Perubahan proyek aktif belum tersimpan. Unduh cadangan atau coba simpan lagi dahulu.')
+  return false
+}
+export const markBackedUp = (): void => { const p = get().project; set({ backedUp: `${p.id}:${p.revision}` }) }
+export async function startNew(): Promise<boolean> {
+  await saver.flush()
+  if (!mayLeave()) return false
+  newProject()
+  return true
+}
+
 export function newProject(): void {
   const project = createProject(randomId())
   saver.attach(project.id, null)
@@ -84,7 +101,7 @@ export function newProject(): void {
 /** Proyek yang sah menggantikan proyek aktif. Yang cacat tidak pernah menyentuh state kerja. */
 export async function openProject(id: string): Promise<{ ok: boolean; reason?: string; raw?: unknown }> {
   await saver.flush()
-  if (id !== get().project.id && saver.hasPending) return { ok: false, reason: 'Perubahan proyek aktif belum tersimpan. Unduh cadangan atau coba simpan lagi dahulu.' }
+  if (id !== get().project.id && !mayLeave()) return { ok: false, reason: get().notice }
   let raw: unknown
   try { raw = await repo?.load(id) } catch { return { ok: false, reason: 'Penyimpanan tidak dapat dibaca.' } }
   if (raw === undefined) return { ok: false, reason: 'Proyek tidak ditemukan di perangkat ini.' }
@@ -96,12 +113,14 @@ export async function openProject(id: string): Promise<{ ok: boolean; reason?: s
 }
 
 /** Menyimpan model sebagai proyek baru, dipakai duplikasi, cadangan dan salinan konflik. */
-export async function adopt(p: Project, name = p.name): Promise<void> {
+export async function adopt(p: Project, name = p.name): Promise<boolean> {
   if (get().save !== 'conflict') await saver.flush()
+  if (p !== get().project && !mayLeave()) return false
   const project = asCopy(p, randomId(), name)
   saver.attach(project.id, null)
   set({ project, boot: 'ready', save: repo ? 'dirty' : 'memory-only', storedRevision: null, ...fresh })
   if (repo) await saver.retry(project)
+  return true
 }
 
 export async function removeProject(id: string): Promise<void> {
@@ -180,7 +199,7 @@ export function applyRemedy(f: Finding, r: Remedy, reason = ''): string | null {
   return dispatch({ op: 'batch', label: r.label, commands: [...r.commands, { op: 'decision/record', ruleId, affectedIds: capabilities, prior: f.explanation, chosen: r.label, reason, inputFingerprint: capabilityFacts(after, capabilities) }] }, { checkpoint: `Sebelum: ${r.label}`.slice(0, 80) })
 }
 
-export const findingsFor = (p: Project, stage: CheckStage): Finding[] => evaluate(p, stage, { brokenAssets: get().brokenAssets }).findings
+export const findingsFor = (p: Project, stage: CheckStage, brokenAssets = get().brokenAssets): Finding[] => evaluate(p, stage, { brokenAssets }).findings
 
 /** F02. */
 export function finishPurpose(): Finding[] {

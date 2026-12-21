@@ -4,7 +4,7 @@ import { blobExporter } from '../infra/exporter.ts'
 import { prepareOffline } from '../infra/assets.ts'
 import type { PrepareState } from '../infra/assets.ts'
 import { LIMITS } from '../domain/types.ts'
-import { adopt, checker, dispatch, flush, newProject, notify, openProject, redo, retrySave, undo, useWork } from '../app/store.ts'
+import { adopt, checker, dispatch, markBackedUp, notify, openProject, redo, retrySave, startNew, undo, useWork } from '../app/store.ts'
 import { setUi } from '../app/ui.ts'
 import { TextField } from './fields.tsx'
 
@@ -14,6 +14,7 @@ export function downloadBackup(): void {
   const p = useWork.getState().project
   try {
     const r = blobExporter.save(backupName(p), serializeBackup(p), 'application/json')
+    if (r.ok) markBackedUp()
     notify(r.ok ? `Cadangan disiapkan: ${backupName(p)}. Berkas ini bisa dibuka lagi dan diubah.` : 'Browser menahan unduhan cadangan. Coba lagi.')
   } catch (e) { notify((e as Error).message) }
 }
@@ -34,7 +35,7 @@ function Menu() {
     <div className="menu" ref={box} onKeyDown={(e) => { if (e.key === 'Escape' && open) { e.stopPropagation(); setOpen(false); button.current?.focus() } }}>
       <button ref={button} type="button" className="button quiet" aria-expanded={open} aria-controls="menu-proyek" onClick={() => setOpen(!open)}>Menu proyek</button>
       {open && <ul id="menu-proyek">
-        <li><button type="button" onClick={run(() => { void flush().then(newProject) })}>Proyek baru</button></li>
+        <li><button type="button" onClick={run(() => { void startNew() })}>Proyek baru</button></li>
         <li><button type="button" onClick={run(() => setUi({ dialog: { kind: 'open' } }))}>Buka atau pulihkan</button></li>
         <li><button type="button" onClick={run(() => void adopt(project, `${project.name} salinan`))}>Duplikasi proyek</button></li>
         <li><button type="button" onClick={run(downloadBackup)}>Cadangkan ke berkas</button></li>

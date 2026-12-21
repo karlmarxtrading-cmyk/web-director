@@ -130,7 +130,7 @@ export function App() {
   const problems = useUi((s) => s.problems)
   const step = useStep()
   const settled = useDeferredValue(project)
-  const findings = useMemo(() => (settled.purposeDone ? findingsFor(settled, step === 'engines' ? 'engines' : 'pages') : []), [settled, step, broken])
+  const findings = useMemo(() => (settled.purposeDone ? findingsFor(settled, step === 'engines' ? 'engines' : 'pages', broken) : []), [settled, step, broken])
 
   useEffect(() => {
     const on = () => { const id = location.hash.slice(1); if (['halaman', 'engine', 'hasil'].includes(id)) visit(id) }
