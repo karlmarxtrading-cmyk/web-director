@@ -45,7 +45,7 @@ main { display: block }
 .reading-intro { max-width: 62ch; margin-top: 16px }
 .reading-actions, .choices, .dialog-actions, .chapter-tools, .page-tools, .page-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px }
 .reading-actions { margin-top: 20px }
-.skip-reading { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px }
+.skip-reading { display: inline-flex; align-items: center; min-height: 44px }
 .reading summary, .more > summary { cursor: pointer }
 #panel-metodologi > summary { list-style: none; display: block }
 #panel-metodologi > summary::-webkit-details-marker { display: none }

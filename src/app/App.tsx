@@ -63,7 +63,10 @@ function Bar({ step, findings }: { step: Step; findings: Finding[] }) {
     // Bilah hanya tampil ketika wilayah kerja sudah mengisi bagian tengah layar.
     const io = new IntersectionObserver(([e]) => setVisible(!!e?.isIntersecting), { rootMargin: '-45% 0px -45% 0px' })
     io.observe(editor)
-    return () => io.disconnect()
+    // Pada layar pendek kolom tujuan bisa diisi tanpa menggulir, jadi bilah juga tampil saat fokus masuk.
+    const focus = () => setVisible(true)
+    editor.addEventListener('focusin', focus)
+    return () => { io.disconnect(); editor.removeEventListener('focusin', focus) }
   }, [])
   useEffect(() => {
     const v = window.visualViewport

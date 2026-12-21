@@ -124,6 +124,13 @@ test('Q32 zoom 200%, lebar 320 dan gerak terbatas', async ({ browser, baseURL })
   }
 })
 
+test('tombol Lanjut tersedia saat tujuan diisi tanpa menggulir', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  const e = await new Editor(page).open()
+  await page.locator('#f-purpose').click()
+  await expect(e.button('Lanjut')).toBeVisible()
+})
+
 test('status simpan dibacakan singkat, bukan setiap ketukan', async ({ page }) => {
   await new Editor(page).open()
   await page.evaluate(() => { const w = window as unknown as { ucap: string[] }; w.ucap = []; const el = document.querySelector('.project-bar > [aria-live]'); if (el) new MutationObserver(() => w.ucap.push(el.textContent ?? '')).observe(el, { childList: true, characterData: true, subtree: true }) })

@@ -25,7 +25,8 @@
     "test:e2e:all": "playwright test --project=chromium --project=firefox --project=webkit",
     "test:a11y": "playwright test --project=a11y",
     "test:perf": "playwright test --project=perf",
-    "verify": "npm run lint && npm run typecheck && npm run validate:content && npm run test:unit && npm run test:integration && npm run test:golden && npm run build && npm run verify:dist && npm run test:e2e && npm run test:a11y && npm run test:perf"
+    "verify": "npm run lint && npm run typecheck && npm run validate:content && npm run validate:trace && npm run test:unit && npm run test:integration && npm run test:golden && npm run build && npm run verify:dist && npm run test:e2e && npm run test:a11y && npm run test:perf",
+    "validate:trace": "node scripts/validate-trace.mjs"
   },
   "dependencies": {
     "dexie": "4.4.7",
@@ -54,7 +55,6 @@
     "fast-check": "5.0.1",
     "globals": "17.15.1",
     "jsdom": "31.3.0",
-    "prettier": "3.10.3",
     "remark-gfm": "4.0.1",
     "remark-parse": "11.0.0",
     "svgo": "4.1.0",
