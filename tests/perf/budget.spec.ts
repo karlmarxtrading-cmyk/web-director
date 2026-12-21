@@ -66,6 +66,18 @@ test('proyek skala §8: buka bagian, periksa dan kompilasi', async ({ page }) =>
   await e.load(besar().p)
   await page.locator('.page-tools button').first().click()
   await expect(page.locator('.component-head').first()).toBeVisible()
+  // Mengetik di proyek besar: dari ketukan sampai huruf tergambar.
+  const type = await page.locator('#f-purpose').evaluate(async (el) => {
+    const t: number[] = []
+    for (let i = 0; i < 50; i++) t.push(await new Promise<number>((ok) => {
+      const a = performance.now()
+      ;(el as HTMLTextAreaElement).focus()
+      document.execCommand('insertText', false, 'a')
+      requestAnimationFrame(() => { const c = new MessageChannel(); c.port1.onmessage = () => ok(performance.now() - a); c.port2.postMessage(0) })
+    }))
+    return t
+  })
+  record('mengetik-skala-besar', type, 150, 0.95)
   const open: number[] = []
   for (let i = 0; i < 50; i++) open.push(await clickToPaint(page, '.component-head', i % 20))
   await e.button('Selesai UI').click()
