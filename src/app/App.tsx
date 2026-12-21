@@ -139,8 +139,10 @@ export function App() {
     const blur = () => void flush()
     const focus = (e: FocusEvent) => {
       const el = e.target as HTMLElement
-      const m = /^f-([a-z0-9]+)(?:-|$)/.exec(el.id)
-      if (m && el.closest('#editor')) setUi({ lastFocus: { projectId: useWork.getState().project.id, fieldId: el.id, entityId: m[1] ?? '' } })
+      if (!el.id.startsWith('f-') || !el.closest('#editor')) return
+      const p = useWork.getState().project
+      const owner = [p.actions, p.components, p.capabilities, p.dataSources, p.pages].flatMap((x) => Object.keys(x)).find((id) => el.id.startsWith(`f-${id}-`))
+      setUi({ lastFocus: { projectId: p.id, fieldId: el.id, entityId: owner ?? '' } })
     }
     addEventListener('hashchange', on)
     document.addEventListener('click', click)

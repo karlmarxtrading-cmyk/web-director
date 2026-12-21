@@ -3,6 +3,7 @@ import { pickTemplate } from '../../src/design/pick.ts'
 import { templateTokens } from '../../src/design/tokens.ts'
 import { applyCommand } from '../../src/domain/reducer.ts'
 import { createProject, reviewFingerprint } from '../../src/domain/project.ts'
+import { missingFields } from '../../src/rules/resolver.ts'
 import type { Action, Capability, Command, Component, Page, Project } from '../../src/domain/types.ts'
 
 /** Pembangun fixture yang hanya memakai perintah publik, sama seperti UI. */
@@ -37,6 +38,11 @@ export class Build {
     const id = this.cap(ref).id
     for (const a of link) this.do({ op: 'capability/link', capabilityId: id, actionId: this.action(a).id, linked: true })
     if (globalReason) this.do({ op: 'capability/update', capabilityId: id, patch: { scope: 'global', globalReason } })
+    return this
+  }
+  /** Mengisi semua konfigurasi yang masih kosong dengan nilai sah. */
+  complete(ref: string): this {
+    for (let left = missingFields(this.cap(ref)); left.length; left = missingFields(this.cap(ref))) this.do({ op: 'capability/update', capabilityId: this.cap(ref).id, patch: { config: Object.fromEntries(left.map((f) => [f.key, f.options?.[0]?.[0] ?? 'Diisi'])) } })
     return this
   }
   ack(): this { return this.do({ op: 'review/ack', fingerprint: reviewFingerprint(this.p) }) }

@@ -14,6 +14,7 @@
 }
 *, *::before, *::after { box-sizing: border-box }
 [hidden]:not([hidden='until-found']) { display: none !important }
+[hidden='until-found'] { margin: 0 !important; padding: 0 !important; border: 0 !important }
 html { scroll-padding-top: 72px; scroll-padding-bottom: calc(var(--bar) + 16px); -webkit-text-size-adjust: 100% }
 body { margin: 0; background: var(--canvas); color: var(--ink); font: 400 1.0625rem/1.5 var(--body); padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); overflow-wrap: break-word }
 h1, h2, h3, h4, h5, h6 { font-family: var(--head); font-weight: 700; line-height: 1.2; margin: 0; text-wrap: balance }

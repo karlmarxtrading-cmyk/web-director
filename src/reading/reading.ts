@@ -144,7 +144,12 @@ function start(): void {
     if (id && location.hash === `#${id}`) { e.preventDefault(); show(id) }
   })
   addEventListener('hashchange', () => show(location.hash.slice(1)))
-  if (location.hash.length > 1) show(location.hash.slice(1))
+  if (location.hash.length > 1) {
+    const go = () => show(location.hash.slice(1))
+    go()
+    // Browser menggulir ke jangkar saat halaman selesai dimuat dan melepas fokus, jadi tujuan dipulihkan sesudahnya.
+    if (document.readyState !== 'complete') addEventListener('load', () => setTimeout(go, 0), { once: true })
+  }
   document.documentElement.dataset['reading'] = 'ready'
 }
 

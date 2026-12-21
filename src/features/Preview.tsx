@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { catalog } from '../catalog/index.ts'
-import { compose } from '../design/compose.ts'
+import { compose, layout } from '../design/compose.ts'
 import { templateTokens } from '../design/tokens.ts'
 import type { ViewName } from '../design/types.ts'
 import { componentGaps, pageComponents } from '../domain/project.ts'
@@ -44,7 +44,10 @@ export function Preview({ page }: { page: Page }) {
     try {
       const c = compose({ template, tokens: tokens ?? own, view, removed, extras })
       const plain = removed.length === 0 && extras.length === 0 && canonical(tokens ?? own) === canonical(own)
-      return { c, plain }
+      // Nomor mengikuti susunan lebar pada kedua ukuran, sehingga satu nomor selalu berarti satu bagian.
+      const numbers = new Map(layout({ template, view: 'wide', removed, extras }).slots.map((s) => [s.key, s.number]))
+      const slots = c.slots.map((s) => ({ ...s, number: numbers.get(s.key) ?? s.number })).sort((a, b) => a.number - b.number)
+      return { c, slots, plain }
     } catch { return null }
     // eslint-disable-next-line react-hooks/exhaustive-deps -- key merangkum semua masukan komposisi
   }, [key])
@@ -72,10 +75,10 @@ export function Preview({ page }: { page: Page }) {
         <div className="canvas">
           {failed
             ? <div className="asset-failed"><p>{template.composition} {template.mobile}</p><button type="button" className="button quiet" onClick={() => { setAttempt((n) => n + 1); setFailed(false) }}>Coba muat gambar lagi</button></div>
-            : url && <img key={attempt} src={url} width={W} height={H} alt={`Pratinjau ${page.name || page.key}: ${template.name}. ${art.c.slots.map((s) => `${s.number}, ${bySlot.get(s.key)?.label ?? s.name}`).join('; ')}.`} onError={() => setFailed(true)} />}
+            : url && <img key={attempt} src={url} width={W} height={H} alt={`Pratinjau ${page.name || page.key}: ${template.name}. ${art.slots.map((s) => `${s.number}, ${bySlot.get(s.key)?.label ?? s.name}`).join('; ')}.`} onError={() => setFailed(true)} />}
           {!failed && (
             <svg className="marks" viewBox={`0 0 ${W} ${H}`} aria-hidden="true">
-              {art.c.slots.map((s) => {
+              {art.slots.map((s) => {
                 const c = bySlot.get(s.key)
                 if (!c) return null
                 const [x, y, w, h] = s.rect
