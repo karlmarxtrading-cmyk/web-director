@@ -371,8 +371,9 @@ test.describe('Q02', () => {
       for (const [i, t] of catalog.templates.entries()) {
         const art = page.locator('article.page').nth(i)
         await art.locator('.page-tools button').first().click()
-        const img = art.locator('.canvas img')
-        await expect.poll(() => img.evaluate((x: HTMLImageElement) => x.naturalWidth)).toBeGreaterThan(0)
+        // Pesan gagal menyebut keadaan gambar, karena jejak CI tidak selalu dapat diunduh.
+        const state = () => art.evaluate((el) => { const x = el.querySelector<HTMLImageElement>('.canvas img'); return x ? (x.naturalWidth > 0 ? 'tampil' : `belum tampil, selesai=${x.complete}, ${x.src.slice(0, 5)}`) : el.querySelector('.canvas .asset-failed') ? 'gagal dimuat' : el.querySelector('.canvas') ? 'tanpa gambar' : 'halaman tertutup' })
+        await expect.poll(state, t.id).toBe('tampil')
         const r = await art.evaluate((el) => ({
           form: [...el.querySelectorAll('.component-head .num')].map((x) => x.textContent), marks: [...el.querySelectorAll('.mark text')].map((x) => x.textContent), slots: el.querySelectorAll('.mark').length,
           names: [...el.querySelectorAll('.component-name')].map((x) => x.textContent), alt: el.querySelector('.canvas img')?.getAttribute('alt') ?? '', over: document.documentElement.scrollWidth - document.documentElement.clientWidth,
