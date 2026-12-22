@@ -1,7 +1,7 @@
 {
- "digest": "73c369fed6294a071e624a5f7b78dbf25aba61fcd64fa2aa76df0f25d6e86733",
- "initialJsKiB": 191.3,
- "initialTotalKiB": 292.3,
+ "digest": "ceb4db46dc40d4743ede726d7c3a432dfeb89a4403a8212b2bb0b450b7efcdad",
+ "initialJsKiB": 191.4,
+ "initialTotalKiB": 292.4,
  "files": [
   {
    "file": "_headers",
@@ -9,9 +9,9 @@
    "sha256": "5b9ee9235c19f4ff4c16e02edf89fa769d9aaa77a9b0a2b58538e43fd5d9ba3a"
   },
   {
-   "file": "assets/app/check.worker-Dp_eyerL.js",
-   "bytes": 138728,
-   "sha256": "186f12de72669e7e089afd2fa445741d7f89edc6d621e709f4ce9350db616199"
+   "file": "assets/app/check.worker-Bg2lkTfT.js",
+   "bytes": 138784,
+   "sha256": "da8e67c271bba493e6015b3969c70b63451daeadf7ddb9120ebbb1e8b20ea3c3"
   },
   {
    "file": "assets/app/dm-sans-400-CW0RaeGs.woff2",
@@ -29,14 +29,14 @@
    "sha256": "35c5efa0e5daa52ee5c6500f5be354bf751fb65c4e49e1d6806c6eb5883e8fe9"
   },
   {
-   "file": "assets/app/index-787QmSYF.js",
-   "bytes": 623856,
-   "sha256": "f1771bf3828067fef1900e3907d0acad34ceed6dcfa542fd3c8f999915b3e1e5"
-  },
-  {
    "file": "assets/app/index-ChXoe5Ak.css",
    "bytes": 20009,
    "sha256": "6554d1b70ceb129fff9b51fb46398d94606b325e4fb6bce6d8c762c77d65143a"
+  },
+  {
+   "file": "assets/app/index-vIN8Ou1a.js",
+   "bytes": 623925,
+   "sha256": "47cce3d9a1a6ea78ba1df38dcba580cef2450cc5cef6c5d0d5c152d20f81ffe7"
   },
   {
    "file": "assets/app/space-grotesk-500-lFbtlQH6.woff2",
@@ -471,7 +471,7 @@
   {
    "file": "index.html",
    "bytes": 107051,
-   "sha256": "a45722a3c9a198a133c4ca168084069445f776a59fd6e27943d0b4e4a8213616"
+   "sha256": "c908cbe9ff457a5671911edd235097007e5416184f303f311def4a5b4da77b19"
   },
   {
    "file": "licenses.txt",

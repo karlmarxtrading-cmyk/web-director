@@ -28,10 +28,16 @@ it.each([['https://contoh.id/a', true], ['http://contoh.id', false], ['javascrip
 it('JSON kanonik tidak bergantung urutan kunci', () => fc.assert(fc.property(fc.dictionary(fc.string(), fc.jsonValue()), (o) => { const r = Object.fromEntries(Object.entries(o).reverse()); return canonical(o) === canonical(r) && fingerprint(o) === fingerprint(r) })))
 
 describe('teks pengguna selalu menjadi data (Q15)', () => {
-  it('label pendek tidak pernah membentuk struktur', () => fc.assert(fc.property(fc.string({ unit: fc.constantFrom('#', '*', '_', '`', '|', '<', '>', '[', ']', '(', ')', '!', '-', '+', '1', '.', '\\', '\n', '\r', ' ', 'a', '&', '~', ':', '/', '@', 'w', '=', '🙂'), maxLength: 40 }), (s) => {
-    const types = new Set(walk(parse(`Nilai: ${inline(s)}`)).map((n) => n.type))
-    return [...types].every((t) => ['root', 'paragraph', 'text'].includes(t))
-  }), { numRuns: 2000 }))
+  it('label pendek tidak pernah membentuk struktur', () => fc.assert(fc.property(fc.string({ unit: fc.constantFrom('#', '*', '_', '`', '|', '<', '>', '[', ']', '(', ')', '!', '-', '+', '1', '.', '\\', '\n', '\r', ' ', 'a', '&', '~', ':', '/', '@', 'w', '=', '🙂', 'www.', 'http://', 'https://', 'a@a.a', 'mailto:', 'xmpp:'), maxLength: 40 }), (s) => {
+    const nodes = walk(parse(`Nilai: ${inline(s)}`))
+    // Isinya juga harus terbaca kembali tanpa ada huruf yang hilang.
+    return nodes.every((n) => ['root', 'paragraph', 'text', 'inlineCode'].includes(n.type)) && nodes.map((n) => n.value ?? '').join('') === `Nilai: ${s.trim().replace(/\s+/gu, ' ')}`.trim()
+  }), { numRuns: 3000, examples: [['_@1.a']] }))
+  it.each(['a@a.a', 'www.a.com', 'http://a.com/x_y', '(https://a.com)', 'mailto:a@b.co', 'x|a@b.co|`c@d.id`'])('alamat %s tidak menjadi tautan, juga di tabel', (s) => {
+    const nodes = walk(parse(`| A |\n|---|\n| ${inline(s)} |`))
+    expect(nodes.filter((n) => n.type === 'link')).toEqual([])
+    expect(nodes.map((n) => n.value ?? '').join('')).toBe(`A${s}`)
+  })
   it('pagar literal tidak dapat ditutup dari dalam', () => fc.assert(fc.property(fc.string({ unit: fc.constantFrom('`', '~', '\n', 'a', '#', ' '), maxLength: 60 }), (s) => {
     const f = fence(s)
     const kids = parse(`${f}text\n${s}\n${f}\n\nakhir`).children ?? []

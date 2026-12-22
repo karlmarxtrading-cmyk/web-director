@@ -9,15 +9,20 @@ export type Block =
 
 export const lf = (s: string): string => s.replace(/\r\n?/g, '\n')
 
+/**
+ * Alamat surel dan web. Pembaca GFM menautkannya dari teks akhir walau tandanya di-escape, jadi ditulis sebagai kode.
+ * Garis tegak dan backtick dikecualikan karena artinya berbeda di dalam tabel dan kode.
+ */
+const ADDRESS = /([^\s|`]*(?:[\w.+-]@[\w-]|:\/\/|www\.)[^\s|`]*)/gi
+
 /** Label pendek pengguna di dalam kalimat atau tabel. Tidak membentuk struktur, HTML atau tautan aktif. */
 export function inline(s: string): string {
-  return lf(s).trim().replace(/\s+/gu, ' ')
-    .replace(/[\\`*_[\]<>|#~&]/g, '\\$&')
-    .replace(/:\/\//g, '\\://')
-    .replace(/www\./gi, (m) => `${m.slice(0, 3)}\\.`)
-    .replace(/@/g, '\\@')
-    .replace(/^([-+=])/, '\\$1')
-    .replace(/^(\d+)([.)])/, '$1\\$2')
+  return lf(s).trim().replace(/\s+/gu, ' ').split(ADDRESS).map((part, i) => (i % 2 ? `\`${part}\`` : escape(part, i === 0))).join('')
+}
+
+function escape(s: string, start: boolean): string {
+  const t = s.replace(/[\\`*_[\]<>|#~&]/g, '\\$&')
+  return start ? t.replace(/^([-+=])/, '\\$1').replace(/^(\d+)([.)])/, '$1\\$2') : t
 }
 
 /** Pagar selalu lebih panjang dari rentetan backtick terpanjang di dalam isi. */
