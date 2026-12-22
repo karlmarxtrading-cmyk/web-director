@@ -105,7 +105,6 @@ test('§12 disusun penuh lewat UI, diunduh sama dengan golden, lalu dibuka ulang
   expect(sansRevision(out.text)).toBe(sansRevision(golden))
   await page.waitForTimeout(700)
   await page.screenshot({ path: 'test-results/shots/result.png' })
-  await page.screenshot({ path: 'test-results/shots/all.png', fullPage: true })
   expect(outside).toEqual([])
 
   await e.saved()

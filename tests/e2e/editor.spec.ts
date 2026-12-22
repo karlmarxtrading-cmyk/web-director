@@ -6,7 +6,7 @@ import { serializeBackup } from '../../src/infra/backup.ts'
 import { catalog } from '../../src/catalog/index.ts'
 import { Build, must } from '../fixtures/build.ts'
 import { pecahan } from '../fixtures/pecahan.ts'
-import { Editor, read } from './driver.ts'
+import { Editor, ownServer, read } from './driver.ts'
 
 const project = pecahan().p
 const active = (page: Page) => page.evaluate(() => document.activeElement?.id ?? '')
@@ -137,12 +137,20 @@ test('Q09 satu halaman tanpa engine', async ({ page }) => {
   expect((await e.finish()).name).toBe('profil.prd')
 })
 
-test('Q11 dan Q33 luring setelah persiapan: desain baru, bab baru, ekspor tanpa permintaan', async ({ page, context }) => {
-  const e = await new Editor(page).open()
+test('Q11 dan Q33 luring setelah persiapan: desain baru, bab baru, ekspor tanpa permintaan', async ({ browser, browserName }) => {
+  // Server sendiri dimatikan sungguhan, sehingga setiap permintaan yang tersisa pasti gagal.
+  const { server, url } = await ownServer()
+  const context = await browser.newContext()
+  const page = await context.newPage()
+  await page.goto(url)
+  const e = new Editor(page)
   await e.load(project)
   await e.button('Siapkan aset untuk sesi luring').click()
   await expect(page.locator('.offline')).toContainText('Siap luring', { timeout: 20_000 })
-  await context.setOffline(true)
+  server.closeAllConnections()
+  await new Promise((ok) => server.close(ok))
+  // Emulasi luring WebKit di Playwright juga menolak blob: lokal, jadi di sana cukup server yang mati.
+  if (browserName !== 'webkit') await context.setOffline(true)
   const lost: string[] = []
   page.on('requestfailed', (r) => lost.push(r.url()))
   await e.addPage('Halaman luring', 'Papan status')
@@ -159,6 +167,7 @@ test('Q11 dan Q33 luring setelah persiapan: desain baru, bab baru, ekspor tanpa 
   const out = await e.finish()
   expect(out.text).toContain('## 12 Ketertelusuran')
   expect(lost).toEqual([])
+  await context.close()
 })
 
 test('Q12 refresh memulihkan, penyimpanan ditolak memakai memori', async ({ page, browser, baseURL }) => {
@@ -338,14 +347,11 @@ test('tahap terkunci mengarah ke prasyarat dengan keterangan', async ({ page }) 
 })
 
 test('pemasangan pada subpath', async ({ browser }) => {
-  // @ts-expect-error skrip server ditulis dalam JavaScript
-  const { serve } = (await import('../../scripts/serve-dist.mjs')) as { serve: (o: object) => Promise<import('node:http').Server> }
-  const s = await serve({ port: 0, base: '/lab/alat/' })
-  const port = (s.address() as { port: number }).port
+  const { server: s, url } = await ownServer('/lab/alat/')
   const page = await browser.newPage()
   const bad: string[] = []
   page.on('response', (r) => { if (r.status() >= 400) bad.push(r.url()) })
-  await page.goto(`http://127.0.0.1:${port}/lab/alat/`)
+  await page.goto(url)
   await expect(page.locator('#f-purpose')).toBeVisible()
   await expect(page.locator('.hero-art img')).toHaveJSProperty('complete', true)
   expect(bad).toEqual([])

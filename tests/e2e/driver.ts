@@ -1,4 +1,5 @@
 import { readFile } from 'node:fs/promises'
+import type { Server } from 'node:http'
 import { expect } from '@playwright/test'
 import type { Locator, Page } from '@playwright/test'
 import { serializeBackup } from '../../src/infra/backup.ts'
@@ -95,3 +96,11 @@ export class Editor {
 export async function read(d: { path(): Promise<string>; suggestedFilename(): string }): Promise<{ name: string; text: string }> { return { name: d.suggestedFilename(), text: await readFile(await d.path(), 'utf8') } }
 /** Nomor revisi bergantung pada jumlah ketukan, sehingga disamakan sebelum dibandingkan. */
 export const sansRevision = (s: string): string => s.replace(/^\| Revisi \| \d+ \|$/m, '| Revisi | - |')
+
+/** Menjalankan server dist terpisah pada porta bebas. */
+export async function ownServer(base = '/'): Promise<{ server: Server; url: string }> {
+  // @ts-expect-error skrip server ditulis dalam JavaScript
+  const { serve } = (await import('../../scripts/serve-dist.mjs')) as { serve: (o: object) => Promise<Server> }
+  const server = await serve({ port: 0, base })
+  return { server, url: `http://127.0.0.1:${(server.address() as { port: number }).port}${base}` }
+}
