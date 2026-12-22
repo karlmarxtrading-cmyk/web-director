@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0-rc.1",
+  "candidate": {
+    "commit": "3bfe4ae5672a51559234f77317819903180546ff",
+    "branch": "feature/ui-ux-director-static",
+    "repository": "https://github.com/karlmarxtrading-cmyk/web-director",
+    "visibility": "public"
+  },
+  "toolchain": {
+    "node": "22.24.0",
+    "npm": "10.9.9",
+    "typescript": "6.0.3",
+    "vite": "8.4.5",
+    "playwright": "1.63.0"
+  },
+  "lockfileSha256": "2d25edfe6ee8e17a31cf6db6121b6bd76e36dd3bed918923d618a421c3d1a644",
+  "versions": {
+    "schema": 2,
+    "catalog": "1.0.0",
+    "rules": "1.0.0",
+    "compiler": "1.0.0",
+    "backupFormat": 1
+  },
+  "dist": {
+    "digest": "ceb4db46dc40d4743ede726d7c3a432dfeb89a4403a8212b2bb0b450b7efcdad",
+    "files": 95,
+    "inventory": "docs/dist-inventory.json"
+  },
+  "ci": {
+    "commit": "3bfe4ae5672a51559234f77317819903180546ff",
+    "url": "https://github.com/karlmarxtrading-cmyk/web-director/actions/runs/50937748296",
+    "jobs": {
+      "Lint, tipe, konten, matriks, unit, integrasi, golden, build identik": "PASS",
+      "WebKit, 35 uji": "PASS",
+      "Performa, 3 uji": "PASS",
+      "Firefox, 35 uji": "PASS",
+      "Chromium, 35 uji": "PASS",
+      "Aksesibilitas, 8 uji": "PASS"
+    }
+  },
+  "deployment": null,
+  "gates": {
+    "GATE-01": "PASS",
+    "GATE-02": "PASS",
+    "GATE-03": "PASS",
+    "GATE-04": "PASS",
+    "GATE-05": "PASS",
+    "GATE-06": "BLOCKED",
+    "GATE-07": "FAIL",
+    "GATE-08": "BLOCKED",
+    "GATE-09": "BLOCKED",
+    "GATE-10": "NOT_RUN",
+    "GATE-11": "BLOCKED"
+  },
+  "decisions": "docs/decisions.md"
+}

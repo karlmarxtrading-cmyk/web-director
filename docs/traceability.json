@@ -1,0 +1,11585 @@
+{
+"version": "1.0.0-rc.1",
+"note": "Status hanya berlaku untuk commit yang disebut di release-manifest.json. Status AC diturunkan dari persyaratan yang dicakupnya, memakai hasil terlemah.",
+"entries": [
+{
+"id": "REQ-0001",
+"source": "REQUIREMENTS",
+"implementation": [
+"README.md",
+"QA_REPORT.md",
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0002",
+"source": "REQUIREMENTS",
+"implementation": [
+"README.md",
+"QA_REPORT.md",
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0003",
+"source": "REQUIREMENTS",
+"implementation": [
+"README.md",
+"QA_REPORT.md",
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0004",
+"source": "REQUIREMENTS",
+"implementation": [
+"README.md",
+"QA_REPORT.md",
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0005",
+"source": "REQUIREMENTS",
+"implementation": [
+"README.md",
+"QA_REPORT.md",
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0006",
+"source": "REQUIREMENTS",
+"implementation": [
+"README.md",
+"QA_REPORT.md",
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0007",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json",
+"package-lock.json",
+"eslint.config.js",
+"tsconfig.json",
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0008",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json",
+"package-lock.json",
+"eslint.config.js",
+"tsconfig.json",
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0009",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json",
+"package-lock.json",
+"eslint.config.js",
+"tsconfig.json",
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0010",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json",
+"package-lock.json",
+"eslint.config.js",
+"tsconfig.json",
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0011",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json",
+"package-lock.json",
+"eslint.config.js",
+"tsconfig.json",
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0012",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json",
+"package-lock.json",
+"eslint.config.js",
+"tsconfig.json",
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0013",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json",
+"package-lock.json",
+"eslint.config.js",
+"tsconfig.json",
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0014",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json",
+"package-lock.json",
+"eslint.config.js",
+"tsconfig.json",
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0015",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json",
+"package-lock.json",
+"eslint.config.js",
+"tsconfig.json",
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0016",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json",
+"package-lock.json",
+"eslint.config.js",
+"tsconfig.json",
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0017",
+"source": "REQUIREMENTS",
+"implementation": [
+"src/domain/reducer.ts",
+"src/app/store.ts",
+"src/rules/evaluate.ts",
+"src/compiler/compile.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/app.test.tsx#ekspor tidak mengubah revisi"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0018",
+"source": "REQUIREMENTS",
+"implementation": [
+"package.json"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0019",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/decisions.md",
+".gitignore",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0020",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/decisions.md",
+".gitignore",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0021",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/decisions.md",
+".gitignore",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0022",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/decisions.md",
+".gitignore",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0023",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/decisions.md",
+".gitignore",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0024",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/decisions.md",
+".gitignore",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0025",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/decisions.md",
+".gitignore",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0026",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/decisions.md",
+".gitignore",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0027",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/decisions.md",
+".gitignore",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0028",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/decisions.md",
+".gitignore",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0029",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/release-runbook.md",
+"scripts/licenses.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0030",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/release-runbook.md",
+"scripts/licenses.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0031",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/release-runbook.md",
+"scripts/licenses.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0032",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/release-runbook.md",
+"scripts/licenses.mjs"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0033",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/release-runbook.md",
+"scripts/licenses.mjs"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0034",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/release-runbook.md",
+"scripts/licenses.mjs"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0035",
+"source": "GLOBAL_RULES",
+"implementation": [
+"HANDOFF.md",
+"docs/release-runbook.md",
+"scripts/licenses.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0036",
+"source": "GLOBAL_RULES",
+"implementation": [
+"docs/traceability.json",
+"scripts/validate-trace.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0037",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0038",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0039",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0040",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0041",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0042",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Memerlukan perangkat nyata, NVDA dan VoiceOver. Bagian otomatis lulus."
+},
+{
+"id": "REQ-0043",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "FAIL",
+"blocker": "Repositori publik atas keputusan pemilik, sedangkan syaratnya privat."
+},
+{
+"id": "REQ-0044",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0045",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0046",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "NOT_RUN",
+"blocker": "Sesi manusia belum dijalankan. Protokol tersedia."
+},
+{
+"id": "REQ-0047",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Pemilik belum menyatakan menerima batas penggunaan, dan syarat sebelumnya belum lengkap."
+},
+{
+"id": "REQ-0048",
+"source": "GLOBAL_RULES",
+"implementation": [
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0049",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"docs/decisions.md",
+".gitignore",
+"scripts/reading.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0050",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"docs/decisions.md",
+".gitignore",
+"scripts/reading.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0051",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"docs/decisions.md",
+".gitignore",
+"scripts/reading.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0052",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"docs/decisions.md",
+".gitignore",
+"scripts/reading.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0053",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"docs/decisions.md",
+".gitignore",
+"scripts/reading.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0054",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"src/features/Result.tsx",
+"src/infra/assets.ts",
+"content/assets/illustrations.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q30"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0055",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"src/features/Result.tsx",
+"src/infra/assets.ts",
+"content/assets/illustrations.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q30"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0056",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"src/features/Result.tsx",
+"src/infra/assets.ts",
+"content/assets/illustrations.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q30"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0057",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"src/features/Result.tsx",
+"src/infra/assets.ts",
+"content/assets/illustrations.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q30"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0058",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"src/features/Result.tsx",
+"src/infra/assets.ts",
+"content/assets/illustrations.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q30"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0059",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"src/features/Result.tsx",
+"src/infra/assets.ts",
+"content/assets/illustrations.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q30"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0060",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"src/features/Result.tsx",
+"src/infra/assets.ts",
+"content/assets/illustrations.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q30"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0061",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"src/features/Result.tsx",
+"src/infra/assets.ts",
+"content/assets/illustrations.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q30"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0062",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"src/features/Result.tsx",
+"src/infra/assets.ts",
+"content/assets/illustrations.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q30"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0063",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"content/reading/source.md"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0064",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/infra/db.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0065",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"src/reading/reading.ts"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q28"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0066",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0067",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0068",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/features/ComponentForm.tsx"
+],
+"cases": [
+"tests/unit/rules.test.ts#kasus uji"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0069",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/features/Problems.tsx"
+],
+"cases": [
+"tests/unit/engines.test.ts#alternatif ditawarkan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0070",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/infra/checker.ts",
+"src/compiler/compile.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#hasil worker sama"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0071",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/infra/exporter.ts",
+"src/infra/backup.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q16"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0072",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0073",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"content/catalog/profiles.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0074",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0075",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0076",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/infra/assets.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q11"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0077",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/app/App.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#tahap terkunci"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0078",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"index.html",
+"content/assets/mark.webp.b64"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0079",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"src/reading/reading.ts"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q29"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0080",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"tests/golden/pecahan.prd"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0081",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"docs/architecture.md",
+"src/domain/ports.ts"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0082",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"docs/architecture.md",
+"src/domain/ports.ts"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0083",
+"source": "PRODUCT_PRESERVATION",
+"implementation": [
+"docs/architecture.md",
+"src/domain/ports.ts"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "N/A",
+"blocker": "Keputusan komersial secara eksplisit ditunda oleh sumber."
+},
+{
+"id": "REQ-0084",
+"source": "M00",
+"implementation": [
+"HANDOFF.md",
+"docs/traceability.json"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0085",
+"source": "M00",
+"implementation": [
+"HANDOFF.md",
+"docs/traceability.json"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0086",
+"source": "M00",
+"implementation": [
+"HANDOFF.md",
+"docs/traceability.json"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0087",
+"source": "M00",
+"implementation": [
+"HANDOFF.md",
+"docs/traceability.json"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0088",
+"source": "M00",
+"implementation": [
+"HANDOFF.md",
+"docs/traceability.json"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0089",
+"source": "M01",
+"implementation": [
+"vite.config.ts",
+".gitignore",
+"src/domain/ports.ts",
+"README.md"
+],
+"cases": [
+"tests/integration/app.test.tsx#tujuan kosong"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0090",
+"source": "M01",
+"implementation": [
+"vite.config.ts",
+".gitignore",
+"src/domain/ports.ts",
+"README.md"
+],
+"cases": [
+"tests/integration/app.test.tsx#tujuan kosong"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0091",
+"source": "M01",
+"implementation": [
+"vite.config.ts",
+".gitignore",
+"src/domain/ports.ts",
+"README.md"
+],
+"cases": [
+"tests/integration/app.test.tsx#tujuan kosong"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0092",
+"source": "M01",
+"implementation": [
+"vite.config.ts",
+".gitignore",
+"src/domain/ports.ts",
+"README.md"
+],
+"cases": [
+"tests/integration/app.test.tsx#tujuan kosong"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0093",
+"source": "M02",
+"implementation": [
+"scripts/reading.mjs",
+"index.html",
+"src/reading/reading.ts",
+"src/styles/main.css"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30",
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0094",
+"source": "M02",
+"implementation": [
+"scripts/reading.mjs",
+"index.html",
+"src/reading/reading.ts",
+"src/styles/main.css"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30",
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0095",
+"source": "M02",
+"implementation": [
+"scripts/reading.mjs",
+"index.html",
+"src/reading/reading.ts",
+"src/styles/main.css"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30",
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0096",
+"source": "M02",
+"implementation": [
+"scripts/reading.mjs",
+"index.html",
+"src/reading/reading.ts",
+"src/styles/main.css"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30",
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0097",
+"source": "M03",
+"implementation": [
+"src/compiler/compile.ts",
+"tests/golden/pecahan.prd"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12",
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0098",
+"source": "M03",
+"implementation": [
+"src/compiler/compile.ts",
+"tests/golden/pecahan.prd"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12",
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0099",
+"source": "M03",
+"implementation": [
+"src/compiler/compile.ts",
+"tests/golden/pecahan.prd"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12",
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0100",
+"source": "M03",
+"implementation": [
+"src/compiler/compile.ts",
+"tests/golden/pecahan.prd"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12",
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0101",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"content/assets/illustrations.ts",
+"src/design/compose.ts",
+"docs/asset-register.json"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain",
+"tests/e2e/editor.spec.ts#24 desain pada"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0102",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"content/assets/illustrations.ts",
+"src/design/compose.ts",
+"docs/asset-register.json"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain",
+"tests/e2e/editor.spec.ts#24 desain pada"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0103",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"content/assets/illustrations.ts",
+"src/design/compose.ts",
+"docs/asset-register.json"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain",
+"tests/e2e/editor.spec.ts#24 desain pada"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0104",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"content/assets/illustrations.ts",
+"src/design/compose.ts",
+"docs/asset-register.json"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain",
+"tests/e2e/editor.spec.ts#24 desain pada"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0105",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"content/assets/illustrations.ts",
+"src/design/compose.ts",
+"docs/asset-register.json"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain",
+"tests/e2e/editor.spec.ts#24 desain pada"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0106",
+"source": "M05",
+"implementation": [
+"src/features/Pages.tsx",
+"src/features/ActionForm.tsx",
+"src/domain/reducer.ts",
+"src/rules/graph.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#Q04",
+"tests/e2e/editor.spec.ts#Q05",
+"tests/e2e/editor.spec.ts#Q03"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0107",
+"source": "M05",
+"implementation": [
+"src/features/Pages.tsx",
+"src/features/ActionForm.tsx",
+"src/domain/reducer.ts",
+"src/rules/graph.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#Q04",
+"tests/e2e/editor.spec.ts#Q05",
+"tests/e2e/editor.spec.ts#Q03"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0108",
+"source": "M05",
+"implementation": [
+"src/features/Pages.tsx",
+"src/features/ActionForm.tsx",
+"src/domain/reducer.ts",
+"src/rules/graph.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#Q04",
+"tests/e2e/editor.spec.ts#Q05",
+"tests/e2e/editor.spec.ts#Q03"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0109",
+"source": "M05",
+"implementation": [
+"src/features/Pages.tsx",
+"src/features/ActionForm.tsx",
+"src/domain/reducer.ts",
+"src/rules/graph.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#Q04",
+"tests/e2e/editor.spec.ts#Q05",
+"tests/e2e/editor.spec.ts#Q03"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0110",
+"source": "M05",
+"implementation": [
+"src/features/Pages.tsx",
+"src/features/ActionForm.tsx",
+"src/domain/reducer.ts",
+"src/rules/graph.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#Q04",
+"tests/e2e/editor.spec.ts#Q05",
+"tests/e2e/editor.spec.ts#Q03"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0111",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts",
+"src/rules/rank.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#katalog memuat",
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/rules.test.ts#Q07"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0112",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts",
+"src/rules/rank.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#katalog memuat",
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/rules.test.ts#Q07"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0113",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts",
+"src/rules/rank.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#katalog memuat",
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/rules.test.ts#Q07"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0114",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts",
+"src/rules/rank.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#katalog memuat",
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/rules.test.ts#Q07"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0115",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts",
+"src/rules/rank.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#katalog memuat",
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/rules.test.ts#Q07"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0116",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts",
+"src/rules/rank.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#katalog memuat",
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/rules.test.ts#Q07"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0117",
+"source": "M07",
+"implementation": [
+"src/app/saver.ts",
+"src/infra/db.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#Q13",
+"tests/integration/backup.test.ts#Q21",
+"tests/e2e/editor.spec.ts#Q14"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0118",
+"source": "M07",
+"implementation": [
+"src/app/saver.ts",
+"src/infra/db.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#Q13",
+"tests/integration/backup.test.ts#Q21",
+"tests/e2e/editor.spec.ts#Q14"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0119",
+"source": "M07",
+"implementation": [
+"src/app/saver.ts",
+"src/infra/db.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#Q13",
+"tests/integration/backup.test.ts#Q21",
+"tests/e2e/editor.spec.ts#Q14"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0120",
+"source": "M07",
+"implementation": [
+"src/app/saver.ts",
+"src/infra/db.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#Q13",
+"tests/integration/backup.test.ts#Q21",
+"tests/e2e/editor.spec.ts#Q14"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0121",
+"source": "M07",
+"implementation": [
+"src/app/saver.ts",
+"src/infra/db.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#Q13",
+"tests/integration/backup.test.ts#Q21",
+"tests/e2e/editor.spec.ts#Q14"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0122",
+"source": "M07",
+"implementation": [
+"src/app/saver.ts",
+"src/infra/db.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#Q13",
+"tests/integration/backup.test.ts#Q21",
+"tests/e2e/editor.spec.ts#Q14"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0123",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/infra/checker.ts",
+"src/infra/exporter.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q17",
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#teks pengguna",
+"tests/e2e/editor.spec.ts#Q16"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0124",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/infra/checker.ts",
+"src/infra/exporter.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q17",
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#teks pengguna",
+"tests/e2e/editor.spec.ts#Q16"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0125",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/infra/checker.ts",
+"src/infra/exporter.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q17",
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#teks pengguna",
+"tests/e2e/editor.spec.ts#Q16"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0126",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/infra/checker.ts",
+"src/infra/exporter.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q17",
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#teks pengguna",
+"tests/e2e/editor.spec.ts#Q16"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0127",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/infra/checker.ts",
+"src/infra/exporter.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q17",
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#teks pengguna",
+"tests/e2e/editor.spec.ts#Q16"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0128",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/infra/checker.ts",
+"src/infra/exporter.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q17",
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#teks pengguna",
+"tests/e2e/editor.spec.ts#Q16"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0129",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "BLOCKED",
+"blocker": "Memerlukan perangkat nyata, NVDA dan VoiceOver. Bagian otomatis lulus."
+},
+{
+"id": "REQ-0130",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "BLOCKED",
+"blocker": "Memerlukan perangkat nyata, NVDA dan VoiceOver. Bagian otomatis lulus."
+},
+{
+"id": "REQ-0131",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "BLOCKED",
+"blocker": "Memerlukan perangkat nyata, NVDA dan VoiceOver. Bagian otomatis lulus."
+},
+{
+"id": "REQ-0132",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0133",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0134",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0135",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0136",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0137",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0138",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0139",
+"source": "M09",
+"implementation": [
+"QA_REPORT.md",
+"playwright.config.ts",
+"public/_headers",
+"scripts/verify-dist.mjs",
+".github/workflows/ci.yml"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran",
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0140",
+"source": "M10",
+"implementation": [
+".github/workflows/ci.yml",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "FAIL",
+"blocker": "Repositori publik atas keputusan pemilik, sedangkan syaratnya privat."
+},
+{
+"id": "REQ-0141",
+"source": "M10",
+"implementation": [
+".github/workflows/ci.yml",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0142",
+"source": "M10",
+"implementation": [
+".github/workflows/ci.yml",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0143",
+"source": "M10",
+"implementation": [
+".github/workflows/ci.yml",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0144",
+"source": "M10",
+"implementation": [
+".github/workflows/ci.yml",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0145",
+"source": "M10",
+"implementation": [
+".github/workflows/ci.yml",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0146",
+"source": "M10",
+"implementation": [
+".github/workflows/ci.yml",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "FAIL",
+"blocker": "Repositori publik atas keputusan pemilik, sedangkan syaratnya privat."
+},
+{
+"id": "REQ-0147",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0148",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0149",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0150",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0151",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0152",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0153",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0154",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0155",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0156",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0157",
+"source": "M11",
+"implementation": [
+"docs/release-runbook.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "BLOCKED",
+"blocker": "Akun, project dan kebijakan akses Cloudflare belum ditetapkan pemilik. Deploy belum diizinkan."
+},
+{
+"id": "REQ-0158",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "NOT_RUN",
+"blocker": "Sesi manusia belum dijalankan. Protokol tersedia."
+},
+{
+"id": "REQ-0159",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "NOT_RUN",
+"blocker": "Sesi manusia belum dijalankan. Protokol tersedia."
+},
+{
+"id": "REQ-0160",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0161",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0162",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0163",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0164",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q26"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0165",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q26"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0166",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q26"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0167",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q27"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0168",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q27"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0169",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q28"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0170",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"index.html"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0171",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q28"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0172",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q26"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0173",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"src/app/App.tsx",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q27",
+"tests/e2e/reading.spec.ts#Q28",
+"tests/e2e/reading.spec.ts#Q29"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0174",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"src/app/App.tsx",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q27",
+"tests/e2e/reading.spec.ts#Q28",
+"tests/e2e/reading.spec.ts#Q29"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0175",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"src/app/App.tsx",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q27",
+"tests/e2e/reading.spec.ts#Q28",
+"tests/e2e/reading.spec.ts#Q29"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0176",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"src/app/App.tsx",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q27",
+"tests/e2e/reading.spec.ts#Q28",
+"tests/e2e/reading.spec.ts#Q29"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0177",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"src/app/App.tsx",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q27",
+"tests/e2e/reading.spec.ts#Q28",
+"tests/e2e/reading.spec.ts#Q29"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0178",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"src/app/App.tsx",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q27",
+"tests/e2e/reading.spec.ts#Q28",
+"tests/e2e/reading.spec.ts#Q29"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0179",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"src/app/App.tsx",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q27",
+"tests/e2e/reading.spec.ts#Q28",
+"tests/e2e/reading.spec.ts#Q29"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0180",
+"source": "M02",
+"implementation": [
+"src/reading/reading.ts",
+"src/app/App.tsx",
+"index.html"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25",
+"tests/e2e/reading.spec.ts#Q27",
+"tests/e2e/reading.spec.ts#Q28",
+"tests/e2e/reading.spec.ts#Q29"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0181",
+"source": "M02",
+"implementation": [
+"scripts/reading.mjs",
+"content/reading/source.md"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30",
+"tests/e2e/reading.spec.ts#bacaan terbuka tanpa"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0182",
+"source": "M02",
+"implementation": [
+"scripts/reading.mjs",
+"content/reading/source.md"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30",
+"tests/e2e/reading.spec.ts#bacaan terbuka tanpa"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0183",
+"source": "M02",
+"implementation": [
+"scripts/reading.mjs",
+"content/reading/source.md"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30",
+"tests/e2e/reading.spec.ts#bacaan terbuka tanpa"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0184",
+"source": "M02",
+"implementation": [
+"scripts/reading.mjs",
+"content/reading/source.md"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30",
+"tests/e2e/reading.spec.ts#bacaan terbuka tanpa"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0185",
+"source": "M02",
+"implementation": [
+"scripts/reading.mjs",
+"content/reading/source.md"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30",
+"tests/e2e/reading.spec.ts#bacaan terbuka tanpa"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0186",
+"source": "M02",
+"implementation": [
+"scripts/reading.mjs",
+"content/reading/source.md"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30",
+"tests/e2e/reading.spec.ts#bacaan terbuka tanpa"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0187",
+"source": "M02",
+"implementation": [
+"index.html",
+"content/assets/mark.webp.b64",
+"scripts/verify-dist.mjs"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0188",
+"source": "M02",
+"implementation": [
+"index.html",
+"content/assets/mark.webp.b64",
+"scripts/verify-dist.mjs"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0189",
+"source": "M02",
+"implementation": [
+"index.html",
+"content/assets/mark.webp.b64",
+"scripts/verify-dist.mjs"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0190",
+"source": "M02",
+"implementation": [
+"index.html",
+"content/assets/mark.webp.b64",
+"scripts/verify-dist.mjs"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0191",
+"source": "M02",
+"implementation": [
+"index.html",
+"content/assets/mark.webp.b64",
+"scripts/verify-dist.mjs"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0192",
+"source": "M02",
+"implementation": [
+"index.html",
+"content/assets/mark.webp.b64",
+"scripts/verify-dist.mjs"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0193",
+"source": "M02",
+"implementation": [
+"index.html",
+"content/assets/mark.webp.b64",
+"scripts/verify-dist.mjs"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0194",
+"source": "M02",
+"implementation": [
+"index.html",
+"content/assets/mark.webp.b64",
+"scripts/verify-dist.mjs"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31",
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0195",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0196",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0197",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0198",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0199",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0200",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0201",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0202",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0203",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0204",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0205",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0206",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0207",
+"source": "M04",
+"implementation": [
+"src/styles/main.css",
+"content/catalog/profiles.ts",
+"src/features/Gallery.tsx",
+"src/features/Style.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada",
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0208",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0209",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0210",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0211",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0212",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0213",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0214",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0215",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0216",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0217",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0218",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0219",
+"source": "M04",
+"implementation": [
+"content/catalog/templates.ts",
+"src/design/scenes.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#geometri, aturan SVG"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0220",
+"source": "M04",
+"implementation": [
+"content/catalog/profiles.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0221",
+"source": "M04",
+"implementation": [
+"content/catalog/profiles.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0222",
+"source": "M04",
+"implementation": [
+"content/catalog/profiles.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0223",
+"source": "M04",
+"implementation": [
+"content/catalog/profiles.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0224",
+"source": "M04",
+"implementation": [
+"content/catalog/profiles.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0225",
+"source": "M04",
+"implementation": [
+"content/catalog/profiles.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#24 desain"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0226",
+"source": "M04",
+"implementation": [
+"src/design/compose.ts",
+"scripts/svg-policy.mjs",
+"src/features/Picture.tsx",
+"src/features/Preview.tsx"
+],
+"cases": [
+"tests/unit/model.test.ts#komposisi sama",
+"tests/e2e/editor.spec.ts#Q23"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0227",
+"source": "M04",
+"implementation": [
+"src/design/compose.ts",
+"scripts/svg-policy.mjs",
+"src/features/Picture.tsx",
+"src/features/Preview.tsx"
+],
+"cases": [
+"tests/unit/model.test.ts#komposisi sama",
+"tests/e2e/editor.spec.ts#Q23"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0228",
+"source": "M04",
+"implementation": [
+"src/design/compose.ts",
+"scripts/svg-policy.mjs",
+"src/features/Picture.tsx",
+"src/features/Preview.tsx"
+],
+"cases": [
+"tests/unit/model.test.ts#komposisi sama",
+"tests/e2e/editor.spec.ts#Q23"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0229",
+"source": "M04",
+"implementation": [
+"src/design/compose.ts",
+"scripts/svg-policy.mjs",
+"src/features/Picture.tsx",
+"src/features/Preview.tsx"
+],
+"cases": [
+"tests/unit/model.test.ts#komposisi sama",
+"tests/e2e/editor.spec.ts#Q23"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0230",
+"source": "M04",
+"implementation": [
+"src/design/compose.ts",
+"scripts/svg-policy.mjs",
+"src/features/Picture.tsx",
+"src/features/Preview.tsx"
+],
+"cases": [
+"tests/unit/model.test.ts#komposisi sama",
+"tests/e2e/editor.spec.ts#Q23"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0231",
+"source": "M04",
+"implementation": [
+"src/design/compose.ts",
+"scripts/svg-policy.mjs",
+"src/features/Picture.tsx",
+"src/features/Preview.tsx"
+],
+"cases": [
+"tests/unit/model.test.ts#komposisi sama",
+"tests/e2e/editor.spec.ts#Q23"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0232",
+"source": "M04",
+"implementation": [
+"src/design/compose.ts",
+"scripts/svg-policy.mjs",
+"src/features/Picture.tsx",
+"src/features/Preview.tsx"
+],
+"cases": [
+"tests/unit/model.test.ts#komposisi sama",
+"tests/e2e/editor.spec.ts#Q23"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0233",
+"source": "M05",
+"implementation": [
+"src/app/store.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0234",
+"source": "M05",
+"implementation": [
+"src/app/store.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0235",
+"source": "M05",
+"implementation": [
+"src/app/store.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/integration/app.test.tsx#tujuan kosong"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0236",
+"source": "M05",
+"implementation": [
+"src/app/store.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0237",
+"source": "M05",
+"implementation": [
+"src/app/store.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0238",
+"source": "M05",
+"implementation": [
+"src/app/store.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0239",
+"source": "M05",
+"implementation": [
+"src/app/store.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0240",
+"source": "M05",
+"implementation": [
+"src/app/store.ts",
+"src/features/Engines.tsx"
+],
+"cases": [
+"tests/e2e/pecahan.spec.ts#§12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0241",
+"source": "M05",
+"implementation": [
+"src/app/store.ts",
+"src/features/Engines.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q16"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0242",
+"source": "M05",
+"implementation": [
+"src/app/store.ts",
+"src/features/Engines.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#F10"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0243",
+"source": "M05",
+"implementation": [
+"src/features/ProjectBar.tsx",
+"src/app/App.tsx",
+"src/domain/text.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01",
+"tests/e2e/editor.spec.ts#Q09",
+"tests/e2e/editor.spec.ts#F10",
+"tests/unit/model.test.ts#Q04"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0244",
+"source": "M05",
+"implementation": [
+"src/features/ProjectBar.tsx",
+"src/app/App.tsx",
+"src/domain/text.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01",
+"tests/e2e/editor.spec.ts#Q09",
+"tests/e2e/editor.spec.ts#F10",
+"tests/unit/model.test.ts#Q04"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0245",
+"source": "M05",
+"implementation": [
+"src/features/ProjectBar.tsx",
+"src/app/App.tsx",
+"src/domain/text.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01",
+"tests/e2e/editor.spec.ts#Q09",
+"tests/e2e/editor.spec.ts#F10",
+"tests/unit/model.test.ts#Q04"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0246",
+"source": "M05",
+"implementation": [
+"src/features/ProjectBar.tsx",
+"src/app/App.tsx",
+"src/domain/text.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01",
+"tests/e2e/editor.spec.ts#Q09",
+"tests/e2e/editor.spec.ts#F10",
+"tests/unit/model.test.ts#Q04"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0247",
+"source": "M05",
+"implementation": [
+"src/features/ProjectBar.tsx",
+"src/app/App.tsx",
+"src/domain/text.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01",
+"tests/e2e/editor.spec.ts#Q09",
+"tests/e2e/editor.spec.ts#F10",
+"tests/unit/model.test.ts#Q04"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0248",
+"source": "M05",
+"implementation": [
+"src/features/ProjectBar.tsx",
+"src/app/App.tsx",
+"src/domain/text.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01",
+"tests/e2e/editor.spec.ts#Q09",
+"tests/e2e/editor.spec.ts#F10",
+"tests/unit/model.test.ts#Q04"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0249",
+"source": "M05",
+"implementation": [
+"src/features/ProjectBar.tsx",
+"src/app/App.tsx",
+"src/domain/text.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01",
+"tests/e2e/editor.spec.ts#Q09",
+"tests/e2e/editor.spec.ts#F10",
+"tests/unit/model.test.ts#Q04"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0250",
+"source": "M05",
+"implementation": [
+"src/features/ProjectBar.tsx",
+"src/app/App.tsx",
+"src/domain/text.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01",
+"tests/e2e/editor.spec.ts#Q09",
+"tests/e2e/editor.spec.ts#F10",
+"tests/unit/model.test.ts#Q04"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0251",
+"source": "M05",
+"implementation": [
+"src/features/ProjectBar.tsx",
+"src/app/App.tsx",
+"src/domain/text.ts",
+"src/features/Pages.tsx"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01",
+"tests/e2e/editor.spec.ts#Q09",
+"tests/e2e/editor.spec.ts#F10",
+"tests/unit/model.test.ts#Q04"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0252",
+"source": "M05",
+"implementation": [
+"src/domain/kinds.ts",
+"src/features/ComponentForm.tsx",
+"src/features/fields.tsx"
+],
+"cases": [
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/model.test.ts#urutan edit acak"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0253",
+"source": "M05",
+"implementation": [
+"src/domain/kinds.ts",
+"src/features/ComponentForm.tsx",
+"src/features/fields.tsx"
+],
+"cases": [
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/model.test.ts#urutan edit acak"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0254",
+"source": "M05",
+"implementation": [
+"src/domain/kinds.ts",
+"src/features/ComponentForm.tsx",
+"src/features/fields.tsx"
+],
+"cases": [
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/model.test.ts#urutan edit acak"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0255",
+"source": "M05",
+"implementation": [
+"src/domain/kinds.ts",
+"src/features/ComponentForm.tsx",
+"src/features/fields.tsx"
+],
+"cases": [
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/model.test.ts#urutan edit acak"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0256",
+"source": "M05",
+"implementation": [
+"src/domain/kinds.ts",
+"src/features/ComponentForm.tsx",
+"src/features/fields.tsx"
+],
+"cases": [
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/model.test.ts#urutan edit acak"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0257",
+"source": "M05",
+"implementation": [
+"src/domain/kinds.ts",
+"src/features/ComponentForm.tsx",
+"src/features/fields.tsx"
+],
+"cases": [
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/model.test.ts#urutan edit acak"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0258",
+"source": "M05",
+"implementation": [
+"src/domain/kinds.ts",
+"src/features/ComponentForm.tsx",
+"src/features/fields.tsx"
+],
+"cases": [
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/model.test.ts#urutan edit acak"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0259",
+"source": "M05",
+"implementation": [
+"src/domain/kinds.ts",
+"src/features/ComponentForm.tsx",
+"src/features/fields.tsx"
+],
+"cases": [
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/model.test.ts#urutan edit acak"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0260",
+"source": "M05",
+"implementation": [
+"src/domain/kinds.ts",
+"src/features/ComponentForm.tsx",
+"src/features/fields.tsx"
+],
+"cases": [
+"tests/unit/rules.test.ts#kasus uji",
+"tests/unit/model.test.ts#urutan edit acak"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0261",
+"source": "M05",
+"implementation": [
+"src/rules/graph.ts",
+"src/design/pick.ts",
+"src/features/Dialogs.tsx"
+],
+"cases": [
+"tests/unit/model.test.ts#keterjangkauan",
+"tests/e2e/editor.spec.ts#Q03",
+"tests/e2e/editor.spec.ts#Q05"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0262",
+"source": "M05",
+"implementation": [
+"src/rules/graph.ts",
+"src/design/pick.ts",
+"src/features/Dialogs.tsx"
+],
+"cases": [
+"tests/unit/model.test.ts#keterjangkauan",
+"tests/e2e/editor.spec.ts#Q03",
+"tests/e2e/editor.spec.ts#Q05"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0263",
+"source": "M05",
+"implementation": [
+"src/rules/graph.ts",
+"src/design/pick.ts",
+"src/features/Dialogs.tsx"
+],
+"cases": [
+"tests/unit/model.test.ts#keterjangkauan",
+"tests/e2e/editor.spec.ts#Q03",
+"tests/e2e/editor.spec.ts#Q05"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0264",
+"source": "M06",
+"implementation": [
+"src/features/Engines.tsx",
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#pencarian mengenali",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0265",
+"source": "M06",
+"implementation": [
+"src/features/Engines.tsx",
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#pencarian mengenali",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0266",
+"source": "M06",
+"implementation": [
+"src/features/Engines.tsx",
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#pencarian mengenali",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0267",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0268",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0269",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0270",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0271",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0272",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0273",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0274",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0275",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0276",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0277",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0278",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0279",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0280",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0281",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0282",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0283",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0284",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0285",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0286",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0287",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0288",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0289",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0290",
+"source": "M06",
+"implementation": [
+"content/catalog/engines.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#konfigurasi",
+"tests/unit/engines.test.ts#hubungan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0291",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0292",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0293",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0294",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0295",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0296",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0297",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0298",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0299",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0300",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0301",
+"source": "M06",
+"implementation": [
+"src/rules/modules.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0302",
+"source": "M06",
+"implementation": [
+"src/compiler/compile.ts"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0303",
+"source": "M06",
+"implementation": [
+"src/rules/rank.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#peringkat stabil",
+"tests/unit/engines.test.ts#transitif",
+"tests/unit/rules.test.ts#hasil evaluasi"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0304",
+"source": "M06",
+"implementation": [
+"src/rules/rank.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#peringkat stabil",
+"tests/unit/engines.test.ts#transitif",
+"tests/unit/rules.test.ts#hasil evaluasi"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0305",
+"source": "M06",
+"implementation": [
+"src/rules/rank.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#peringkat stabil",
+"tests/unit/engines.test.ts#transitif",
+"tests/unit/rules.test.ts#hasil evaluasi"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0306",
+"source": "M06",
+"implementation": [
+"src/rules/rank.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#peringkat stabil",
+"tests/unit/engines.test.ts#transitif",
+"tests/unit/rules.test.ts#hasil evaluasi"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0307",
+"source": "M06",
+"implementation": [
+"src/rules/rank.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#peringkat stabil",
+"tests/unit/engines.test.ts#transitif",
+"tests/unit/rules.test.ts#hasil evaluasi"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0308",
+"source": "M06",
+"implementation": [
+"src/rules/rank.ts",
+"src/rules/resolver.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#peringkat stabil",
+"tests/unit/engines.test.ts#transitif",
+"tests/unit/rules.test.ts#hasil evaluasi"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0309",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0310",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0311",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0312",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0313",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0314",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0315",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0316",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0317",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0318",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0319",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0320",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0321",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0322",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0323",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0324",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0325",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0326",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0327",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0328",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0329",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0330",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0331",
+"source": "M06",
+"implementation": [
+"content/catalog/rules.ts",
+"src/rules/evaluate.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#positif",
+"tests/unit/rules.test.ts#negatif",
+"tests/unit/rules.test.ts#pemulihan"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0332",
+"source": "M01",
+"implementation": [
+"src/app/store.ts",
+"src/domain/reducer.ts",
+"src/infra/checker.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/storage.test.ts#Q17",
+"tests/integration/backup.test.ts#skema final"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0333",
+"source": "M01",
+"implementation": [
+"src/app/store.ts",
+"src/domain/reducer.ts",
+"src/infra/checker.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/storage.test.ts#Q17",
+"tests/integration/backup.test.ts#skema final"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0334",
+"source": "M01",
+"implementation": [
+"src/app/store.ts",
+"src/domain/reducer.ts",
+"src/infra/checker.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/storage.test.ts#Q17",
+"tests/integration/backup.test.ts#skema final"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0335",
+"source": "M01",
+"implementation": [
+"src/app/store.ts",
+"src/domain/reducer.ts",
+"src/infra/checker.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/storage.test.ts#Q17",
+"tests/integration/backup.test.ts#skema final"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0336",
+"source": "M01",
+"implementation": [
+"src/app/store.ts",
+"src/domain/reducer.ts",
+"src/infra/checker.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/storage.test.ts#Q17",
+"tests/integration/backup.test.ts#skema final"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0337",
+"source": "M01",
+"implementation": [
+"src/app/store.ts",
+"src/domain/reducer.ts",
+"src/infra/checker.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/storage.test.ts#Q17",
+"tests/integration/backup.test.ts#skema final"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0338",
+"source": "M01",
+"implementation": [
+"src/app/store.ts",
+"src/domain/reducer.ts",
+"src/infra/checker.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/storage.test.ts#Q17",
+"tests/integration/backup.test.ts#skema final"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0339",
+"source": "M01",
+"implementation": [
+"src/app/store.ts",
+"src/domain/reducer.ts",
+"src/infra/checker.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/storage.test.ts#Q17",
+"tests/integration/backup.test.ts#skema final"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0340",
+"source": "M01",
+"implementation": [
+"src/app/store.ts",
+"src/domain/reducer.ts",
+"src/infra/checker.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/storage.test.ts#Q17",
+"tests/integration/backup.test.ts#skema final"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0341",
+"source": "M01",
+"implementation": [
+"src/app/store.ts",
+"src/domain/reducer.ts",
+"src/infra/checker.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/unit/model.test.ts#urutan edit acak",
+"tests/integration/storage.test.ts#Q17",
+"tests/integration/backup.test.ts#skema final"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0342",
+"source": "M01",
+"implementation": [
+"src/domain/types.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/integration/backup.test.ts#skema final",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0343",
+"source": "M01",
+"implementation": [
+"src/domain/types.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/integration/backup.test.ts#skema final",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0344",
+"source": "M01",
+"implementation": [
+"src/domain/types.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/integration/backup.test.ts#skema final",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0345",
+"source": "M01",
+"implementation": [
+"src/domain/types.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/integration/backup.test.ts#skema final",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0346",
+"source": "M01",
+"implementation": [
+"src/domain/types.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/integration/backup.test.ts#skema final",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0347",
+"source": "M01",
+"implementation": [
+"src/domain/types.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/integration/backup.test.ts#skema final",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0348",
+"source": "M01",
+"implementation": [
+"src/domain/types.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/integration/backup.test.ts#skema final",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0349",
+"source": "M01",
+"implementation": [
+"src/domain/types.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/integration/backup.test.ts#skema final",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0350",
+"source": "M01",
+"implementation": [
+"src/domain/types.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/integration/backup.test.ts#skema final",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0351",
+"source": "M01",
+"implementation": [
+"src/domain/types.ts",
+"content/schemas.mjs"
+],
+"cases": [
+"tests/integration/backup.test.ts#skema final",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0352",
+"source": "M01",
+"implementation": [
+"docs/decisions.md",
+"scripts/licenses.mjs",
+"package-lock.json",
+".github/workflows/ci.yml"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0353",
+"source": "M01",
+"implementation": [
+"docs/decisions.md",
+"scripts/licenses.mjs",
+"package-lock.json",
+".github/workflows/ci.yml"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0354",
+"source": "M01",
+"implementation": [
+"docs/decisions.md",
+"scripts/licenses.mjs",
+"package-lock.json",
+".github/workflows/ci.yml"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0355",
+"source": "M01",
+"implementation": [
+"docs/decisions.md",
+"scripts/licenses.mjs",
+"package-lock.json",
+".github/workflows/ci.yml"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0356",
+"source": "M07",
+"implementation": [
+"src/domain/types.ts"
+],
+"cases": [
+"tests/unit/scale.test.ts#Q22",
+"tests/e2e/editor.spec.ts#Q14"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0357",
+"source": "M07",
+"implementation": [
+"src/infra/db.ts",
+"src/app/saver.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#ketikan digabung",
+"tests/integration/storage.test.ts#hanya sepuluh",
+"tests/integration/backup.test.ts#versi masa depan",
+"tests/integration/backup.test.ts#dari skema 1"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0358",
+"source": "M07",
+"implementation": [
+"src/infra/db.ts",
+"src/app/saver.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#ketikan digabung",
+"tests/integration/storage.test.ts#hanya sepuluh",
+"tests/integration/backup.test.ts#versi masa depan",
+"tests/integration/backup.test.ts#dari skema 1"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0359",
+"source": "M07",
+"implementation": [
+"src/infra/db.ts",
+"src/app/saver.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#ketikan digabung",
+"tests/integration/storage.test.ts#hanya sepuluh",
+"tests/integration/backup.test.ts#versi masa depan",
+"tests/integration/backup.test.ts#dari skema 1"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0360",
+"source": "M07",
+"implementation": [
+"src/infra/db.ts",
+"src/app/saver.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#ketikan digabung",
+"tests/integration/storage.test.ts#hanya sepuluh",
+"tests/integration/backup.test.ts#versi masa depan",
+"tests/integration/backup.test.ts#dari skema 1"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0361",
+"source": "M07",
+"implementation": [
+"src/infra/db.ts",
+"src/app/saver.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#ketikan digabung",
+"tests/integration/storage.test.ts#hanya sepuluh",
+"tests/integration/backup.test.ts#versi masa depan",
+"tests/integration/backup.test.ts#dari skema 1"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0362",
+"source": "M07",
+"implementation": [
+"src/infra/db.ts",
+"src/app/saver.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#ketikan digabung",
+"tests/integration/storage.test.ts#hanya sepuluh",
+"tests/integration/backup.test.ts#versi masa depan",
+"tests/integration/backup.test.ts#dari skema 1"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0363",
+"source": "M07",
+"implementation": [
+"src/infra/db.ts",
+"src/app/saver.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#ketikan digabung",
+"tests/integration/storage.test.ts#hanya sepuluh",
+"tests/integration/backup.test.ts#versi masa depan",
+"tests/integration/backup.test.ts#dari skema 1"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0364",
+"source": "M07",
+"implementation": [
+"src/infra/db.ts",
+"src/app/saver.ts",
+"src/infra/backup.ts",
+"src/infra/migrate.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/integration/storage.test.ts#ketikan digabung",
+"tests/integration/storage.test.ts#hanya sepuluh",
+"tests/integration/backup.test.ts#versi masa depan",
+"tests/integration/backup.test.ts#dari skema 1"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0365",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0366",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0367",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0368",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0369",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0370",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0371",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0372",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0373",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0374",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0375",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0376",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0377",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0378",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0379",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0380",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0381",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0382",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0383",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0384",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0385",
+"source": "M08",
+"implementation": [
+"src/compiler/compile.ts",
+"src/compiler/markdown.ts",
+"src/domain/text.ts",
+"src/features/Result.tsx"
+],
+"cases": [
+"tests/golden/pecahan.test.ts#dokumen §12",
+"tests/unit/text.test.ts#pagar literal",
+"tests/e2e/editor.spec.ts#Q16",
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0386",
+"source": "M09",
+"implementation": [
+"public/_headers",
+"src/infra/backup.ts",
+"docs/architecture.md"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q20",
+"tests/e2e/editor.spec.ts#masukan HTML",
+"tests/e2e/editor.spec.ts#Q14",
+"tests/e2e/editor.spec.ts#Q24"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0387",
+"source": "M09",
+"implementation": [
+"public/_headers",
+"src/infra/backup.ts",
+"docs/architecture.md"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q20",
+"tests/e2e/editor.spec.ts#masukan HTML",
+"tests/e2e/editor.spec.ts#Q14",
+"tests/e2e/editor.spec.ts#Q24"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0388",
+"source": "M09",
+"implementation": [
+"public/_headers",
+"src/infra/backup.ts",
+"docs/architecture.md"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q20",
+"tests/e2e/editor.spec.ts#masukan HTML",
+"tests/e2e/editor.spec.ts#Q14",
+"tests/e2e/editor.spec.ts#Q24"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0389",
+"source": "M09",
+"implementation": [
+"public/_headers",
+"src/infra/backup.ts",
+"docs/architecture.md"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q20",
+"tests/e2e/editor.spec.ts#masukan HTML",
+"tests/e2e/editor.spec.ts#Q14",
+"tests/e2e/editor.spec.ts#Q24"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0390",
+"source": "M09",
+"implementation": [
+"public/_headers",
+"src/infra/backup.ts",
+"docs/architecture.md"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q20",
+"tests/e2e/editor.spec.ts#masukan HTML",
+"tests/e2e/editor.spec.ts#Q14",
+"tests/e2e/editor.spec.ts#Q24"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0391",
+"source": "M09",
+"implementation": [
+"public/_headers",
+"src/infra/backup.ts",
+"docs/architecture.md"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q20",
+"tests/e2e/editor.spec.ts#masukan HTML",
+"tests/e2e/editor.spec.ts#Q14",
+"tests/e2e/editor.spec.ts#Q24"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0392",
+"source": "M09",
+"implementation": [
+"src/styles/main.css"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#axe dan ukuran"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "BLOCKED",
+"blocker": "Memerlukan perangkat nyata, NVDA dan VoiceOver. Bagian otomatis lulus."
+},
+{
+"id": "REQ-0393",
+"source": "M09",
+"implementation": [
+"src/features/Picture.tsx",
+"src/infra/assets.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q11"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0394",
+"source": "M09",
+"implementation": [
+"scripts/verify-dist.mjs"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0395",
+"source": "M09",
+"implementation": [
+"index.html"
+],
+"cases": [
+"tests/perf/budget.spec.ts#muat awal"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0396",
+"source": "M09",
+"implementation": [
+"src/features/Gallery.tsx"
+],
+"cases": [
+"tests/perf/budget.spec.ts#respons memilih"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0397",
+"source": "M09",
+"implementation": [
+"src/workers/check.worker.ts"
+],
+"cases": [
+"tests/perf/budget.spec.ts#proyek skala"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0398",
+"source": "M09",
+"implementation": [
+"src/workers/check.worker.ts"
+],
+"cases": [
+"tests/perf/budget.spec.ts#proyek skala"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0399",
+"source": "M09",
+"implementation": [
+"src/app/saver.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q12",
+"tests/e2e/editor.spec.ts#Q12",
+"tests/e2e/editor.spec.ts#Q13"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0400",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q01",
+"tests/unit/text.test.ts#Q01"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0401",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#24 desain pada"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0402",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q03",
+"tests/unit/model.test.ts#Q03"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0403",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#Q04"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0404",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q05",
+"tests/unit/model.test.ts#Q05"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0405",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/unit/model.test.ts#Q06"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0406",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q07",
+"tests/unit/rules.test.ts#Q07"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0407",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/unit/rules.test.ts#Q08"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0408",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q09"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0409",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#Q10"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0410",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q11"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0411",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q12",
+"tests/integration/storage.test.ts#Q12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0412",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q13",
+"tests/integration/storage.test.ts#Q13"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0413",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q14"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0414",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/unit/text.test.ts#Q15"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0415",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q16"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0416",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/integration/storage.test.ts#Q17"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0417",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#Q18"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "BLOCKED",
+"blocker": "Memerlukan perangkat nyata, NVDA dan VoiceOver. Bagian otomatis lulus."
+},
+{
+"id": "REQ-0418",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/unit/engines.test.ts#pelepasan",
+"tests/golden/pecahan.test.ts#dokumen §12"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0419",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q20"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0420",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q21",
+"tests/integration/backup.test.ts#Q21"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0421",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/unit/scale.test.ts#Q22"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0422",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q23"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0423",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q24",
+"tests/integration/storage.test.ts#Q24"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0424",
+"source": "M09",
+"implementation": [
+"src/reading/reading.ts"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q25"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0425",
+"source": "M09",
+"implementation": [
+"src/reading/reading.ts"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q26"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0426",
+"source": "M09",
+"implementation": [
+"src/reading/reading.ts"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q27"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0427",
+"source": "M09",
+"implementation": [
+"src/reading/reading.ts"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q28"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0428",
+"source": "M09",
+"implementation": [
+"src/reading/reading.ts"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q29"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0429",
+"source": "M09",
+"implementation": [
+"src/reading/reading.ts"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q30"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0430",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q31"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0431",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/a11y/a11y.spec.ts#Q32"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0432",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/editor.spec.ts#Q11 dan Q33"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "BLOCKED",
+"blocker": "Memerlukan perangkat nyata, NVDA dan VoiceOver. Bagian otomatis lulus."
+},
+{
+"id": "REQ-0433",
+"source": "M09",
+"implementation": [
+"src/app/store.ts"
+],
+"cases": [
+"tests/e2e/reading.spec.ts#Q34"
+],
+"evidence": [
+"artifacts/1.0.0-rc.1/hasil-uji.json"
+],
+"method": "uji otomatis",
+"status": "PASS"
+},
+{
+"id": "REQ-0434",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "NOT_RUN",
+"blocker": "Sesi manusia belum dijalankan. Protokol tersedia."
+},
+{
+"id": "REQ-0435",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "NOT_RUN",
+"blocker": "Sesi manusia belum dijalankan. Protokol tersedia."
+},
+{
+"id": "REQ-0436",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "NOT_RUN",
+"blocker": "Sesi manusia belum dijalankan. Protokol tersedia."
+},
+{
+"id": "REQ-0437",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "NOT_RUN",
+"blocker": "Sesi manusia belum dijalankan. Protokol tersedia."
+},
+{
+"id": "REQ-0438",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "NOT_RUN",
+"blocker": "Sesi manusia belum dijalankan. Protokol tersedia."
+},
+{
+"id": "REQ-0439",
+"source": "M12",
+"implementation": [
+"docs/uat/protokol.md"
+],
+"cases": [],
+"evidence": [],
+"method": "tinjauan",
+"status": "NOT_RUN",
+"blocker": "Sesi manusia belum dijalankan. Protokol tersedia."
+},
+{
+"id": "REQ-0440",
+"source": "PROJECT_MEMORY_REQUIREMENTS",
+"implementation": [
+"docs/decisions.md",
+"docs/traceability.json",
+"docs/CHANGELOG.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0441",
+"source": "PROJECT_MEMORY_REQUIREMENTS",
+"implementation": [
+"docs/decisions.md",
+"docs/traceability.json",
+"docs/CHANGELOG.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0442",
+"source": "PROJECT_MEMORY_REQUIREMENTS",
+"implementation": [
+"docs/decisions.md",
+"docs/traceability.json",
+"docs/CHANGELOG.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0443",
+"source": "PROJECT_MEMORY_REQUIREMENTS",
+"implementation": [
+"docs/decisions.md",
+"docs/traceability.json",
+"docs/CHANGELOG.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0444",
+"source": "PROJECT_MEMORY_REQUIREMENTS",
+"implementation": [
+"docs/decisions.md",
+"docs/traceability.json",
+"docs/CHANGELOG.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0445",
+"source": "PROJECT_MEMORY_REQUIREMENTS",
+"implementation": [
+"docs/decisions.md",
+"docs/traceability.json",
+"docs/CHANGELOG.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0446",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"README.md",
+"docs/architecture.md",
+"docs/asset-register.json",
+"docs/release-runbook.md",
+"release-manifest.json",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0447",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"README.md",
+"docs/architecture.md",
+"docs/asset-register.json",
+"docs/release-runbook.md",
+"release-manifest.json",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0448",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"README.md",
+"docs/architecture.md",
+"docs/asset-register.json",
+"docs/release-runbook.md",
+"release-manifest.json",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0449",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"README.md",
+"docs/architecture.md",
+"docs/asset-register.json",
+"docs/release-runbook.md",
+"release-manifest.json",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0450",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"README.md",
+"docs/architecture.md",
+"docs/asset-register.json",
+"docs/release-runbook.md",
+"release-manifest.json",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0451",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"README.md",
+"docs/architecture.md",
+"docs/asset-register.json",
+"docs/release-runbook.md",
+"release-manifest.json",
+"QA_REPORT.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0452",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"QA_REPORT.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0453",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"QA_REPORT.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0454",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"QA_REPORT.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0455",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"QA_REPORT.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0456",
+"source": "FINAL_DELIVERABLES",
+"implementation": [
+"QA_REPORT.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0457",
+"source": "STOP_CONDITION",
+"implementation": [
+"QA_REPORT.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "REQ-0458",
+"source": "STOP_CONDITION",
+"implementation": [
+"QA_REPORT.md",
+"HANDOFF.md"
+],
+"cases": [],
+"evidence": [
+"QA_REPORT.md"
+],
+"method": "tinjauan",
+"status": "PASS"
+},
+{
+"id": "AC-0001",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0001",
+"REQ-0002",
+"REQ-0003"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0002",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0004",
+"REQ-0005",
+"REQ-0006"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0003",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0007",
+"REQ-0008",
+"REQ-0009",
+"REQ-0010",
+"REQ-0011",
+"REQ-0012",
+"REQ-0013",
+"REQ-0014",
+"REQ-0015",
+"REQ-0016"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0004",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0017",
+"REQ-0018"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0005",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0019",
+"REQ-0020",
+"REQ-0021",
+"REQ-0022"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0006",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0023",
+"REQ-0024",
+"REQ-0025",
+"REQ-0026"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0007",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0027",
+"REQ-0028"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0008",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0029",
+"REQ-0030",
+"REQ-0031",
+"REQ-0032",
+"REQ-0033",
+"REQ-0034",
+"REQ-0035"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0009",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0036"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0010",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0037"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0011",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0038"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0012",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0039"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0013",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0040"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0014",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0041"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0015",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0042"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0016",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0043"
+],
+"status": "FAIL"
+},
+{
+"id": "AC-0017",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0044"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0018",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0045"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0019",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0046"
+],
+"status": "NOT_RUN"
+},
+{
+"id": "AC-0020",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0047"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0021",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0048"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0022",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0049",
+"REQ-0050",
+"REQ-0051",
+"REQ-0052",
+"REQ-0053"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0023",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0054",
+"REQ-0055",
+"REQ-0056",
+"REQ-0057"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0024",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0058",
+"REQ-0059",
+"REQ-0060",
+"REQ-0061",
+"REQ-0062"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0025",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0063",
+"REQ-0064",
+"REQ-0065",
+"REQ-0066",
+"REQ-0067",
+"REQ-0068"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0026",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0069",
+"REQ-0070",
+"REQ-0071",
+"REQ-0072",
+"REQ-0073",
+"REQ-0074"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0027",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0075",
+"REQ-0076",
+"REQ-0077",
+"REQ-0078",
+"REQ-0079",
+"REQ-0080"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0028",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0081",
+"REQ-0082",
+"REQ-0083"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0029",
+"source": "M00",
+"covers": [
+"REQ-0084"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0030",
+"source": "M00",
+"covers": [
+"REQ-0085"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0031",
+"source": "M00",
+"covers": [
+"REQ-0086"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0032",
+"source": "M00",
+"covers": [
+"REQ-0087"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0033",
+"source": "M00",
+"covers": [
+"REQ-0088"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0034",
+"source": "M01",
+"covers": [
+"REQ-0089"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0035",
+"source": "M01",
+"covers": [
+"REQ-0090"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0036",
+"source": "M01",
+"covers": [
+"REQ-0091"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0037",
+"source": "M01",
+"covers": [
+"REQ-0092"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0038",
+"source": "M02",
+"covers": [
+"REQ-0093"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0039",
+"source": "M02",
+"covers": [
+"REQ-0094"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0040",
+"source": "M02",
+"covers": [
+"REQ-0095"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0041",
+"source": "M02",
+"covers": [
+"REQ-0096"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0042",
+"source": "M03",
+"covers": [
+"REQ-0097"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0043",
+"source": "M03",
+"covers": [
+"REQ-0098"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0044",
+"source": "M03",
+"covers": [
+"REQ-0099"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0045",
+"source": "M03",
+"covers": [
+"REQ-0100"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0046",
+"source": "M04",
+"covers": [
+"REQ-0101"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0047",
+"source": "M04",
+"covers": [
+"REQ-0102"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0048",
+"source": "M04",
+"covers": [
+"REQ-0103"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0049",
+"source": "M04",
+"covers": [
+"REQ-0104"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0050",
+"source": "M04",
+"covers": [
+"REQ-0105"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0051",
+"source": "M05",
+"covers": [
+"REQ-0106"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0052",
+"source": "M05",
+"covers": [
+"REQ-0107"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0053",
+"source": "M05",
+"covers": [
+"REQ-0108"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0054",
+"source": "M05",
+"covers": [
+"REQ-0109"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0055",
+"source": "M05",
+"covers": [
+"REQ-0110"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0056",
+"source": "M06",
+"covers": [
+"REQ-0111"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0057",
+"source": "M06",
+"covers": [
+"REQ-0112"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0058",
+"source": "M06",
+"covers": [
+"REQ-0113"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0059",
+"source": "M06",
+"covers": [
+"REQ-0114"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0060",
+"source": "M06",
+"covers": [
+"REQ-0115"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0061",
+"source": "M06",
+"covers": [
+"REQ-0116"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0062",
+"source": "M07",
+"covers": [
+"REQ-0117"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0063",
+"source": "M07",
+"covers": [
+"REQ-0118"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0064",
+"source": "M07",
+"covers": [
+"REQ-0119"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0065",
+"source": "M07",
+"covers": [
+"REQ-0120"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0066",
+"source": "M07",
+"covers": [
+"REQ-0121"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0067",
+"source": "M07",
+"covers": [
+"REQ-0122"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0068",
+"source": "M08",
+"covers": [
+"REQ-0123"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0069",
+"source": "M08",
+"covers": [
+"REQ-0124"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0070",
+"source": "M08",
+"covers": [
+"REQ-0125"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0071",
+"source": "M08",
+"covers": [
+"REQ-0126"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0072",
+"source": "M08",
+"covers": [
+"REQ-0127"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0073",
+"source": "M08",
+"covers": [
+"REQ-0128"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0074",
+"source": "M09",
+"covers": [
+"REQ-0129"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0075",
+"source": "M09",
+"covers": [
+"REQ-0130"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0076",
+"source": "M09",
+"covers": [
+"REQ-0131"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0077",
+"source": "M09",
+"covers": [
+"REQ-0132"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0078",
+"source": "M09",
+"covers": [
+"REQ-0133"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0079",
+"source": "M09",
+"covers": [
+"REQ-0134"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0080",
+"source": "M09",
+"covers": [
+"REQ-0135"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0081",
+"source": "M09",
+"covers": [
+"REQ-0136"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0082",
+"source": "M09",
+"covers": [
+"REQ-0137",
+"REQ-0138"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0083",
+"source": "M09",
+"covers": [
+"REQ-0139"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0084",
+"source": "M10",
+"covers": [
+"REQ-0140"
+],
+"status": "FAIL"
+},
+{
+"id": "AC-0085",
+"source": "M10",
+"covers": [
+"REQ-0141"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0086",
+"source": "M10",
+"covers": [
+"REQ-0142"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0087",
+"source": "M10",
+"covers": [
+"REQ-0143"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0088",
+"source": "M10",
+"covers": [
+"REQ-0144"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0089",
+"source": "M10",
+"covers": [
+"REQ-0145"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0090",
+"source": "M10",
+"covers": [
+"REQ-0146"
+],
+"status": "FAIL"
+},
+{
+"id": "AC-0091",
+"source": "M11",
+"covers": [
+"REQ-0147"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0092",
+"source": "M11",
+"covers": [
+"REQ-0148"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0093",
+"source": "M11",
+"covers": [
+"REQ-0149"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0094",
+"source": "M11",
+"covers": [
+"REQ-0150"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0095",
+"source": "M11",
+"covers": [
+"REQ-0151"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0096",
+"source": "M11",
+"covers": [
+"REQ-0152"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0097",
+"source": "M11",
+"covers": [
+"REQ-0153"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0098",
+"source": "M11",
+"covers": [
+"REQ-0154"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0099",
+"source": "M11",
+"covers": [
+"REQ-0155"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0100",
+"source": "M11",
+"covers": [
+"REQ-0156"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0101",
+"source": "M11",
+"covers": [
+"REQ-0157"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0102",
+"source": "M12",
+"covers": [
+"REQ-0158"
+],
+"status": "NOT_RUN"
+},
+{
+"id": "AC-0103",
+"source": "M12",
+"covers": [
+"REQ-0159"
+],
+"status": "NOT_RUN"
+},
+{
+"id": "AC-0104",
+"source": "M12",
+"covers": [
+"REQ-0160"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0105",
+"source": "M12",
+"covers": [
+"REQ-0161"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0106",
+"source": "M12",
+"covers": [
+"REQ-0162"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0107",
+"source": "M02",
+"covers": [
+"REQ-0163"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0108",
+"source": "M02",
+"covers": [
+"REQ-0164"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0109",
+"source": "M02",
+"covers": [
+"REQ-0165"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0110",
+"source": "M02",
+"covers": [
+"REQ-0166"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0111",
+"source": "M02",
+"covers": [
+"REQ-0167"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0112",
+"source": "M02",
+"covers": [
+"REQ-0168"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0113",
+"source": "M02",
+"covers": [
+"REQ-0169"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0114",
+"source": "M02",
+"covers": [
+"REQ-0170"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0115",
+"source": "M02",
+"covers": [
+"REQ-0171"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0116",
+"source": "M02",
+"covers": [
+"REQ-0172"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0117",
+"source": "M02",
+"covers": [
+"REQ-0173",
+"REQ-0174",
+"REQ-0175"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0118",
+"source": "M02",
+"covers": [
+"REQ-0176",
+"REQ-0177",
+"REQ-0178"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0119",
+"source": "M02",
+"covers": [
+"REQ-0179",
+"REQ-0180"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0120",
+"source": "M02",
+"covers": [
+"REQ-0181",
+"REQ-0182",
+"REQ-0183"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0121",
+"source": "M02",
+"covers": [
+"REQ-0184",
+"REQ-0185",
+"REQ-0186"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0122",
+"source": "M02",
+"covers": [
+"REQ-0187"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0123",
+"source": "M02",
+"covers": [
+"REQ-0188"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0124",
+"source": "M02",
+"covers": [
+"REQ-0189"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0125",
+"source": "M02",
+"covers": [
+"REQ-0190"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0126",
+"source": "M02",
+"covers": [
+"REQ-0191"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0127",
+"source": "M02",
+"covers": [
+"REQ-0192"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0128",
+"source": "M02",
+"covers": [
+"REQ-0193",
+"REQ-0194"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0129",
+"source": "M04",
+"covers": [
+"REQ-0195"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0130",
+"source": "M04",
+"covers": [
+"REQ-0196"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0131",
+"source": "M04",
+"covers": [
+"REQ-0197"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0132",
+"source": "M04",
+"covers": [
+"REQ-0198"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0133",
+"source": "M04",
+"covers": [
+"REQ-0199"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0134",
+"source": "M04",
+"covers": [
+"REQ-0200"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0135",
+"source": "M04",
+"covers": [
+"REQ-0201"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0136",
+"source": "M04",
+"covers": [
+"REQ-0202"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0137",
+"source": "M04",
+"covers": [
+"REQ-0203",
+"REQ-0204",
+"REQ-0205"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0138",
+"source": "M04",
+"covers": [
+"REQ-0206",
+"REQ-0207"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0139",
+"source": "M04",
+"covers": [
+"REQ-0208"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0140",
+"source": "M04",
+"covers": [
+"REQ-0209"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0141",
+"source": "M04",
+"covers": [
+"REQ-0210"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0142",
+"source": "M04",
+"covers": [
+"REQ-0211"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0143",
+"source": "M04",
+"covers": [
+"REQ-0212"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0144",
+"source": "M04",
+"covers": [
+"REQ-0213"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0145",
+"source": "M04",
+"covers": [
+"REQ-0214"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0146",
+"source": "M04",
+"covers": [
+"REQ-0215"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0147",
+"source": "M04",
+"covers": [
+"REQ-0216"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0148",
+"source": "M04",
+"covers": [
+"REQ-0217"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0149",
+"source": "M04",
+"covers": [
+"REQ-0218"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0150",
+"source": "M04",
+"covers": [
+"REQ-0219"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0151",
+"source": "M04",
+"covers": [
+"REQ-0220"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0152",
+"source": "M04",
+"covers": [
+"REQ-0221"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0153",
+"source": "M04",
+"covers": [
+"REQ-0222"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0154",
+"source": "M04",
+"covers": [
+"REQ-0223"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0155",
+"source": "M04",
+"covers": [
+"REQ-0224"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0156",
+"source": "M04",
+"covers": [
+"REQ-0225"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0157",
+"source": "M04",
+"covers": [
+"REQ-0226",
+"REQ-0227",
+"REQ-0228"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0158",
+"source": "M04",
+"covers": [
+"REQ-0229",
+"REQ-0230",
+"REQ-0231"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0159",
+"source": "M04",
+"covers": [
+"REQ-0232"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0160",
+"source": "M05",
+"covers": [
+"REQ-0233"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0161",
+"source": "M05",
+"covers": [
+"REQ-0234"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0162",
+"source": "M05",
+"covers": [
+"REQ-0235"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0163",
+"source": "M05",
+"covers": [
+"REQ-0236"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0164",
+"source": "M05",
+"covers": [
+"REQ-0237"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0165",
+"source": "M05",
+"covers": [
+"REQ-0238"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0166",
+"source": "M05",
+"covers": [
+"REQ-0239"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0167",
+"source": "M05",
+"covers": [
+"REQ-0240"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0168",
+"source": "M05",
+"covers": [
+"REQ-0241"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0169",
+"source": "M05",
+"covers": [
+"REQ-0242"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0170",
+"source": "M05",
+"covers": [
+"REQ-0243",
+"REQ-0244",
+"REQ-0245"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0171",
+"source": "M05",
+"covers": [
+"REQ-0246",
+"REQ-0247",
+"REQ-0248"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0172",
+"source": "M05",
+"covers": [
+"REQ-0249",
+"REQ-0250",
+"REQ-0251"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0173",
+"source": "M05",
+"covers": [
+"REQ-0252"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0174",
+"source": "M05",
+"covers": [
+"REQ-0253"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0175",
+"source": "M05",
+"covers": [
+"REQ-0254"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0176",
+"source": "M05",
+"covers": [
+"REQ-0255"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0177",
+"source": "M05",
+"covers": [
+"REQ-0256"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0178",
+"source": "M05",
+"covers": [
+"REQ-0257"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0179",
+"source": "M05",
+"covers": [
+"REQ-0258"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0180",
+"source": "M05",
+"covers": [
+"REQ-0259"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0181",
+"source": "M05",
+"covers": [
+"REQ-0260"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0182",
+"source": "M05",
+"covers": [
+"REQ-0261",
+"REQ-0262",
+"REQ-0263"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0183",
+"source": "M06",
+"covers": [
+"REQ-0264",
+"REQ-0265",
+"REQ-0266"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0184",
+"source": "M06",
+"covers": [
+"REQ-0267"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0185",
+"source": "M06",
+"covers": [
+"REQ-0268"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0186",
+"source": "M06",
+"covers": [
+"REQ-0269"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0187",
+"source": "M06",
+"covers": [
+"REQ-0270"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0188",
+"source": "M06",
+"covers": [
+"REQ-0271"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0189",
+"source": "M06",
+"covers": [
+"REQ-0272"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0190",
+"source": "M06",
+"covers": [
+"REQ-0273"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0191",
+"source": "M06",
+"covers": [
+"REQ-0274"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0192",
+"source": "M06",
+"covers": [
+"REQ-0275"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0193",
+"source": "M06",
+"covers": [
+"REQ-0276"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0194",
+"source": "M06",
+"covers": [
+"REQ-0277"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0195",
+"source": "M06",
+"covers": [
+"REQ-0278"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0196",
+"source": "M06",
+"covers": [
+"REQ-0279"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0197",
+"source": "M06",
+"covers": [
+"REQ-0280"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0198",
+"source": "M06",
+"covers": [
+"REQ-0281"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0199",
+"source": "M06",
+"covers": [
+"REQ-0282"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0200",
+"source": "M06",
+"covers": [
+"REQ-0283"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0201",
+"source": "M06",
+"covers": [
+"REQ-0284"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0202",
+"source": "M06",
+"covers": [
+"REQ-0285"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0203",
+"source": "M06",
+"covers": [
+"REQ-0286"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0204",
+"source": "M06",
+"covers": [
+"REQ-0287"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0205",
+"source": "M06",
+"covers": [
+"REQ-0288"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0206",
+"source": "M06",
+"covers": [
+"REQ-0289"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0207",
+"source": "M06",
+"covers": [
+"REQ-0290"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0208",
+"source": "M06",
+"covers": [
+"REQ-0291"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0209",
+"source": "M06",
+"covers": [
+"REQ-0292"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0210",
+"source": "M06",
+"covers": [
+"REQ-0293"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0211",
+"source": "M06",
+"covers": [
+"REQ-0294"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0212",
+"source": "M06",
+"covers": [
+"REQ-0295"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0213",
+"source": "M06",
+"covers": [
+"REQ-0296"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0214",
+"source": "M06",
+"covers": [
+"REQ-0297"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0215",
+"source": "M06",
+"covers": [
+"REQ-0298"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0216",
+"source": "M06",
+"covers": [
+"REQ-0299"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0217",
+"source": "M06",
+"covers": [
+"REQ-0300"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0218",
+"source": "M06",
+"covers": [
+"REQ-0301"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0219",
+"source": "M06",
+"covers": [
+"REQ-0302"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0220",
+"source": "M06",
+"covers": [
+"REQ-0303",
+"REQ-0304",
+"REQ-0305"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0221",
+"source": "M06",
+"covers": [
+"REQ-0306",
+"REQ-0307",
+"REQ-0308"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0222",
+"source": "M06",
+"covers": [
+"REQ-0309"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0223",
+"source": "M06",
+"covers": [
+"REQ-0310"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0224",
+"source": "M06",
+"covers": [
+"REQ-0311"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0225",
+"source": "M06",
+"covers": [
+"REQ-0312"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0226",
+"source": "M06",
+"covers": [
+"REQ-0313"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0227",
+"source": "M06",
+"covers": [
+"REQ-0314"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0228",
+"source": "M06",
+"covers": [
+"REQ-0315"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0229",
+"source": "M06",
+"covers": [
+"REQ-0316"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0230",
+"source": "M06",
+"covers": [
+"REQ-0317"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0231",
+"source": "M06",
+"covers": [
+"REQ-0318"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0232",
+"source": "M06",
+"covers": [
+"REQ-0319"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0233",
+"source": "M06",
+"covers": [
+"REQ-0320"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0234",
+"source": "M06",
+"covers": [
+"REQ-0321"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0235",
+"source": "M06",
+"covers": [
+"REQ-0322"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0236",
+"source": "M06",
+"covers": [
+"REQ-0323"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0237",
+"source": "M06",
+"covers": [
+"REQ-0324"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0238",
+"source": "M06",
+"covers": [
+"REQ-0325"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0239",
+"source": "M06",
+"covers": [
+"REQ-0326"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0240",
+"source": "M06",
+"covers": [
+"REQ-0327"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0241",
+"source": "M06",
+"covers": [
+"REQ-0328"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0242",
+"source": "M06",
+"covers": [
+"REQ-0329"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0243",
+"source": "M06",
+"covers": [
+"REQ-0330"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0244",
+"source": "M06",
+"covers": [
+"REQ-0331"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0245",
+"source": "M01",
+"covers": [
+"REQ-0332",
+"REQ-0333",
+"REQ-0334"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0246",
+"source": "M01",
+"covers": [
+"REQ-0335",
+"REQ-0336",
+"REQ-0337"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0247",
+"source": "M01",
+"covers": [
+"REQ-0338",
+"REQ-0339",
+"REQ-0340"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0248",
+"source": "M01",
+"covers": [
+"REQ-0341"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0249",
+"source": "M01",
+"covers": [
+"REQ-0342"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0250",
+"source": "M01",
+"covers": [
+"REQ-0343"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0251",
+"source": "M01",
+"covers": [
+"REQ-0344"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0252",
+"source": "M01",
+"covers": [
+"REQ-0345"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0253",
+"source": "M01",
+"covers": [
+"REQ-0346"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0254",
+"source": "M01",
+"covers": [
+"REQ-0347"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0255",
+"source": "M01",
+"covers": [
+"REQ-0348"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0256",
+"source": "M01",
+"covers": [
+"REQ-0349"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0257",
+"source": "M01",
+"covers": [
+"REQ-0350"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0258",
+"source": "M01",
+"covers": [
+"REQ-0351"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0259",
+"source": "M01",
+"covers": [
+"REQ-0352",
+"REQ-0353",
+"REQ-0354"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0260",
+"source": "M01",
+"covers": [
+"REQ-0355"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0261",
+"source": "M07",
+"covers": [
+"REQ-0356",
+"REQ-0357",
+"REQ-0358"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0262",
+"source": "M07",
+"covers": [
+"REQ-0359",
+"REQ-0360",
+"REQ-0361"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0263",
+"source": "M07",
+"covers": [
+"REQ-0362",
+"REQ-0363",
+"REQ-0364"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0264",
+"source": "M08",
+"covers": [
+"REQ-0365"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0265",
+"source": "M08",
+"covers": [
+"REQ-0366"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0266",
+"source": "M08",
+"covers": [
+"REQ-0367"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0267",
+"source": "M08",
+"covers": [
+"REQ-0368"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0268",
+"source": "M08",
+"covers": [
+"REQ-0369"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0269",
+"source": "M08",
+"covers": [
+"REQ-0370"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0270",
+"source": "M08",
+"covers": [
+"REQ-0371"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0271",
+"source": "M08",
+"covers": [
+"REQ-0372"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0272",
+"source": "M08",
+"covers": [
+"REQ-0373"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0273",
+"source": "M08",
+"covers": [
+"REQ-0374"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0274",
+"source": "M08",
+"covers": [
+"REQ-0375"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0275",
+"source": "M08",
+"covers": [
+"REQ-0376"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0276",
+"source": "M08",
+"covers": [
+"REQ-0377",
+"REQ-0378",
+"REQ-0379"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0277",
+"source": "M08",
+"covers": [
+"REQ-0380",
+"REQ-0381",
+"REQ-0382"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0278",
+"source": "M08",
+"covers": [
+"REQ-0383",
+"REQ-0384",
+"REQ-0385"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0279",
+"source": "M09",
+"covers": [
+"REQ-0386",
+"REQ-0387",
+"REQ-0388"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0280",
+"source": "M09",
+"covers": [
+"REQ-0389",
+"REQ-0390",
+"REQ-0391"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0281",
+"source": "M09",
+"covers": [
+"REQ-0392",
+"REQ-0393"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0282",
+"source": "M09",
+"covers": [
+"REQ-0394"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0283",
+"source": "M09",
+"covers": [
+"REQ-0395"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0284",
+"source": "M09",
+"covers": [
+"REQ-0396"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0285",
+"source": "M09",
+"covers": [
+"REQ-0397"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0286",
+"source": "M09",
+"covers": [
+"REQ-0398"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0287",
+"source": "M09",
+"covers": [
+"REQ-0399"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0288",
+"source": "M09",
+"covers": [
+"REQ-0400"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0289",
+"source": "M09",
+"covers": [
+"REQ-0401"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0290",
+"source": "M09",
+"covers": [
+"REQ-0402"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0291",
+"source": "M09",
+"covers": [
+"REQ-0403"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0292",
+"source": "M09",
+"covers": [
+"REQ-0404"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0293",
+"source": "M09",
+"covers": [
+"REQ-0405"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0294",
+"source": "M09",
+"covers": [
+"REQ-0406"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0295",
+"source": "M09",
+"covers": [
+"REQ-0407"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0296",
+"source": "M09",
+"covers": [
+"REQ-0408"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0297",
+"source": "M09",
+"covers": [
+"REQ-0409"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0298",
+"source": "M09",
+"covers": [
+"REQ-0410"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0299",
+"source": "M09",
+"covers": [
+"REQ-0411"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0300",
+"source": "M09",
+"covers": [
+"REQ-0412"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0301",
+"source": "M09",
+"covers": [
+"REQ-0413"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0302",
+"source": "M09",
+"covers": [
+"REQ-0414"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0303",
+"source": "M09",
+"covers": [
+"REQ-0415"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0304",
+"source": "M09",
+"covers": [
+"REQ-0416"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0305",
+"source": "M09",
+"covers": [
+"REQ-0417"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0306",
+"source": "M09",
+"covers": [
+"REQ-0418"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0307",
+"source": "M09",
+"covers": [
+"REQ-0419"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0308",
+"source": "M09",
+"covers": [
+"REQ-0420"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0309",
+"source": "M09",
+"covers": [
+"REQ-0421"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0310",
+"source": "M09",
+"covers": [
+"REQ-0422"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0311",
+"source": "M09",
+"covers": [
+"REQ-0423"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0312",
+"source": "M09",
+"covers": [
+"REQ-0424"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0313",
+"source": "M09",
+"covers": [
+"REQ-0425"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0314",
+"source": "M09",
+"covers": [
+"REQ-0426"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0315",
+"source": "M09",
+"covers": [
+"REQ-0427"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0316",
+"source": "M09",
+"covers": [
+"REQ-0428"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0317",
+"source": "M09",
+"covers": [
+"REQ-0429"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0318",
+"source": "M09",
+"covers": [
+"REQ-0430"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0319",
+"source": "M09",
+"covers": [
+"REQ-0431"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0320",
+"source": "M09",
+"covers": [
+"REQ-0432"
+],
+"status": "BLOCKED"
+},
+{
+"id": "AC-0321",
+"source": "M09",
+"covers": [
+"REQ-0433"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0322",
+"source": "M12",
+"covers": [
+"REQ-0434",
+"REQ-0435",
+"REQ-0436"
+],
+"status": "NOT_RUN"
+},
+{
+"id": "AC-0323",
+"source": "M12",
+"covers": [
+"REQ-0437",
+"REQ-0438",
+"REQ-0439"
+],
+"status": "NOT_RUN"
+},
+{
+"id": "AC-0324",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0440",
+"REQ-0441",
+"REQ-0442",
+"REQ-0443",
+"REQ-0444",
+"REQ-0445"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0325",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0446"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0326",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0447"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0327",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0448"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0328",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0449"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0329",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0450"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0330",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0451"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0331",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0452",
+"REQ-0453",
+"REQ-0454",
+"REQ-0455",
+"REQ-0456"
+],
+"status": "PASS"
+},
+{
+"id": "AC-0332",
+"source": "ACCEPTANCE_CRITERIA",
+"covers": [
+"REQ-0457",
+"REQ-0458"
+],
+"status": "PASS"
+},
+{
+"id": "D01",
+"requirement": "REQ-0063",
+"status": "PASS"
+},
+{
+"id": "D02",
+"requirement": "REQ-0064",
+"status": "PASS"
+},
+{
+"id": "D03",
+"requirement": "REQ-0065",
+"status": "PASS"
+},
+{
+"id": "D04",
+"requirement": "REQ-0066",
+"status": "PASS"
+},
+{
+"id": "D05",
+"requirement": "REQ-0067",
+"status": "PASS"
+},
+{
+"id": "D06",
+"requirement": "REQ-0068",
+"status": "PASS"
+},
+{
+"id": "D07",
+"requirement": "REQ-0069",
+"status": "PASS"
+},
+{
+"id": "D08",
+"requirement": "REQ-0070",
+"status": "PASS"
+},
+{
+"id": "D09",
+"requirement": "REQ-0071",
+"status": "PASS"
+},
+{
+"id": "D10",
+"requirement": "REQ-0072",
+"status": "PASS"
+},
+{
+"id": "D11",
+"requirement": "REQ-0073",
+"status": "PASS"
+},
+{
+"id": "D12",
+"requirement": "REQ-0074",
+"status": "PASS"
+},
+{
+"id": "D13",
+"requirement": "REQ-0075",
+"status": "PASS"
+},
+{
+"id": "D14",
+"requirement": "REQ-0076",
+"status": "PASS"
+},
+{
+"id": "D15",
+"requirement": "REQ-0077",
+"status": "PASS"
+},
+{
+"id": "D16",
+"requirement": "REQ-0078",
+"status": "PASS"
+},
+{
+"id": "D17",
+"requirement": "REQ-0079",
+"status": "PASS"
+},
+{
+"id": "D18",
+"requirement": "REQ-0080",
+"status": "PASS"
+},
+{
+"id": "B01",
+"requirement": "REQ-0163",
+"status": "PASS"
+},
+{
+"id": "B02",
+"requirement": "REQ-0164",
+"status": "PASS"
+},
+{
+"id": "B03",
+"requirement": "REQ-0165",
+"status": "PASS"
+},
+{
+"id": "B04",
+"requirement": "REQ-0166",
+"status": "PASS"
+},
+{
+"id": "B05",
+"requirement": "REQ-0167",
+"status": "PASS"
+},
+{
+"id": "B06",
+"requirement": "REQ-0168",
+"status": "PASS"
+},
+{
+"id": "B07",
+"requirement": "REQ-0169",
+"status": "PASS"
+},
+{
+"id": "B08",
+"requirement": "REQ-0170",
+"status": "PASS"
+},
+{
+"id": "B09",
+"requirement": "REQ-0171",
+"status": "PASS"
+},
+{
+"id": "B10",
+"requirement": "REQ-0172",
+"status": "PASS"
+},
+{
+"id": "F01",
+"requirement": "REQ-0233",
+"status": "PASS"
+},
+{
+"id": "F02",
+"requirement": "REQ-0234",
+"status": "PASS"
+},
+{
+"id": "F03",
+"requirement": "REQ-0235",
+"status": "PASS"
+},
+{
+"id": "F04",
+"requirement": "REQ-0236",
+"status": "PASS"
+},
+{
+"id": "F05",
+"requirement": "REQ-0237",
+"status": "PASS"
+},
+{
+"id": "F06",
+"requirement": "REQ-0238",
+"status": "PASS"
+},
+{
+"id": "F07",
+"requirement": "REQ-0239",
+"status": "PASS"
+},
+{
+"id": "F08",
+"requirement": "REQ-0240",
+"status": "PASS"
+},
+{
+"id": "F09",
+"requirement": "REQ-0241",
+"status": "PASS"
+},
+{
+"id": "F10",
+"requirement": "REQ-0242",
+"status": "PASS"
+},
+{
+"id": "M01",
+"requirement": "REQ-0291",
+"status": "PASS"
+},
+{
+"id": "M02",
+"requirement": "REQ-0292",
+"status": "PASS"
+},
+{
+"id": "M03",
+"requirement": "REQ-0293",
+"status": "PASS"
+},
+{
+"id": "M04",
+"requirement": "REQ-0294",
+"status": "PASS"
+},
+{
+"id": "M05",
+"requirement": "REQ-0295",
+"status": "PASS"
+},
+{
+"id": "M06",
+"requirement": "REQ-0296",
+"status": "PASS"
+},
+{
+"id": "M07",
+"requirement": "REQ-0297",
+"status": "PASS"
+},
+{
+"id": "M08",
+"requirement": "REQ-0298",
+"status": "PASS"
+},
+{
+"id": "M09",
+"requirement": "REQ-0299",
+"status": "PASS"
+},
+{
+"id": "M10",
+"requirement": "REQ-0300",
+"status": "PASS"
+},
+{
+"id": "M11",
+"requirement": "REQ-0301",
+"status": "PASS"
+},
+{
+"id": "M12",
+"requirement": "REQ-0302",
+"status": "PASS"
+},
+{
+"id": "E01",
+"requirement": "REQ-0267",
+"subject": "E01",
+"status": "PASS"
+},
+{
+"id": "E02",
+"requirement": "REQ-0268",
+"subject": "E02",
+"status": "PASS"
+},
+{
+"id": "E03",
+"requirement": "REQ-0269",
+"subject": "E03",
+"status": "PASS"
+},
+{
+"id": "E04",
+"requirement": "REQ-0270",
+"subject": "E04",
+"status": "PASS"
+},
+{
+"id": "E05",
+"requirement": "REQ-0271",
+"subject": "E05",
+"status": "PASS"
+},
+{
+"id": "E06",
+"requirement": "REQ-0272",
+"subject": "E06",
+"status": "PASS"
+},
+{
+"id": "E07",
+"requirement": "REQ-0273",
+"subject": "E07",
+"status": "PASS"
+},
+{
+"id": "E08",
+"requirement": "REQ-0274",
+"subject": "E08",
+"status": "PASS"
+},
+{
+"id": "E09",
+"requirement": "REQ-0275",
+"subject": "E09",
+"status": "PASS"
+},
+{
+"id": "E10",
+"requirement": "REQ-0276",
+"subject": "E10",
+"status": "PASS"
+},
+{
+"id": "E11",
+"requirement": "REQ-0277",
+"subject": "E11",
+"status": "PASS"
+},
+{
+"id": "E12",
+"requirement": "REQ-0278",
+"subject": "E12",
+"status": "PASS"
+},
+{
+"id": "E13",
+"requirement": "REQ-0279",
+"subject": "E13",
+"status": "PASS"
+},
+{
+"id": "E14",
+"requirement": "REQ-0280",
+"subject": "E14",
+"status": "PASS"
+},
+{
+"id": "E15",
+"requirement": "REQ-0281",
+"subject": "E15",
+"status": "PASS"
+},
+{
+"id": "E16",
+"requirement": "REQ-0282",
+"subject": "E16",
+"status": "PASS"
+},
+{
+"id": "E17",
+"requirement": "REQ-0283",
+"subject": "E17",
+"status": "PASS"
+},
+{
+"id": "E18",
+"requirement": "REQ-0284",
+"subject": "E18",
+"status": "PASS"
+},
+{
+"id": "E19",
+"requirement": "REQ-0285",
+"subject": "E19",
+"status": "PASS"
+},
+{
+"id": "E20",
+"requirement": "REQ-0286",
+"subject": "E20",
+"status": "PASS"
+},
+{
+"id": "E21",
+"requirement": "REQ-0287",
+"subject": "E21",
+"status": "PASS"
+},
+{
+"id": "E22",
+"requirement": "REQ-0288",
+"subject": "E22",
+"status": "PASS"
+},
+{
+"id": "E23",
+"requirement": "REQ-0289",
+"subject": "E23",
+"status": "PASS"
+},
+{
+"id": "E24",
+"requirement": "REQ-0290",
+"subject": "E24",
+"status": "PASS"
+},
+{
+"id": "R01",
+"requirement": "REQ-0309",
+"subject": "R01",
+"status": "PASS"
+},
+{
+"id": "R02",
+"requirement": "REQ-0310",
+"subject": "R02",
+"status": "PASS"
+},
+{
+"id": "R03",
+"requirement": "REQ-0311",
+"subject": "R03",
+"status": "PASS"
+},
+{
+"id": "R04",
+"requirement": "REQ-0312",
+"subject": "R04",
+"status": "PASS"
+},
+{
+"id": "R05",
+"requirement": "REQ-0313",
+"subject": "R05",
+"status": "PASS"
+},
+{
+"id": "R06",
+"requirement": "REQ-0314",
+"subject": "R06",
+"status": "PASS"
+},
+{
+"id": "R07",
+"requirement": "REQ-0315",
+"subject": "R07",
+"status": "PASS"
+},
+{
+"id": "R08",
+"requirement": "REQ-0316",
+"subject": "R08",
+"status": "PASS"
+},
+{
+"id": "R09",
+"requirement": "REQ-0317",
+"subject": "R09",
+"status": "PASS"
+},
+{
+"id": "R10",
+"requirement": "REQ-0318",
+"subject": "R10",
+"status": "PASS"
+},
+{
+"id": "R11",
+"requirement": "REQ-0319",
+"subject": "R11",
+"status": "PASS"
+},
+{
+"id": "R12",
+"requirement": "REQ-0320",
+"subject": "R12",
+"status": "PASS"
+},
+{
+"id": "R13",
+"requirement": "REQ-0321",
+"subject": "R13",
+"status": "PASS"
+},
+{
+"id": "R14",
+"requirement": "REQ-0322",
+"subject": "R14",
+"status": "PASS"
+},
+{
+"id": "R15",
+"requirement": "REQ-0323",
+"subject": "R15",
+"status": "PASS"
+},
+{
+"id": "R16",
+"requirement": "REQ-0324",
+"subject": "R16",
+"status": "PASS"
+},
+{
+"id": "R17",
+"requirement": "REQ-0325",
+"subject": "R17",
+"status": "PASS"
+},
+{
+"id": "R18",
+"requirement": "REQ-0326",
+"subject": "R18",
+"status": "PASS"
+},
+{
+"id": "R19",
+"requirement": "REQ-0327",
+"subject": "R19",
+"status": "PASS"
+},
+{
+"id": "R20",
+"requirement": "REQ-0328",
+"subject": "R20",
+"status": "PASS"
+},
+{
+"id": "R21",
+"requirement": "REQ-0329",
+"subject": "R21",
+"status": "PASS"
+},
+{
+"id": "R22",
+"requirement": "REQ-0330",
+"subject": "R22",
+"status": "PASS"
+},
+{
+"id": "R23",
+"requirement": "REQ-0331",
+"subject": "R23",
+"status": "PASS"
+},
+{
+"id": "Q01",
+"requirement": "REQ-0400",
+"status": "PASS"
+},
+{
+"id": "Q02",
+"requirement": "REQ-0401",
+"status": "PASS"
+},
+{
+"id": "Q03",
+"requirement": "REQ-0402",
+"status": "PASS"
+},
+{
+"id": "Q04",
+"requirement": "REQ-0403",
+"status": "PASS"
+},
+{
+"id": "Q05",
+"requirement": "REQ-0404",
+"status": "PASS"
+},
+{
+"id": "Q06",
+"requirement": "REQ-0405",
+"status": "PASS"
+},
+{
+"id": "Q07",
+"requirement": "REQ-0406",
+"status": "PASS"
+},
+{
+"id": "Q08",
+"requirement": "REQ-0407",
+"status": "PASS"
+},
+{
+"id": "Q09",
+"requirement": "REQ-0408",
+"status": "PASS"
+},
+{
+"id": "Q10",
+"requirement": "REQ-0409",
+"status": "PASS"
+},
+{
+"id": "Q11",
+"requirement": "REQ-0410",
+"status": "PASS"
+},
+{
+"id": "Q12",
+"requirement": "REQ-0411",
+"status": "PASS"
+},
+{
+"id": "Q13",
+"requirement": "REQ-0412",
+"status": "PASS"
+},
+{
+"id": "Q14",
+"requirement": "REQ-0413",
+"status": "PASS"
+},
+{
+"id": "Q15",
+"requirement": "REQ-0414",
+"status": "PASS"
+},
+{
+"id": "Q16",
+"requirement": "REQ-0415",
+"status": "PASS"
+},
+{
+"id": "Q17",
+"requirement": "REQ-0416",
+"status": "PASS"
+},
+{
+"id": "Q18",
+"requirement": "REQ-0417",
+"status": "BLOCKED"
+},
+{
+"id": "Q19",
+"requirement": "REQ-0418",
+"status": "PASS"
+},
+{
+"id": "Q20",
+"requirement": "REQ-0419",
+"status": "PASS"
+},
+{
+"id": "Q21",
+"requirement": "REQ-0420",
+"status": "PASS"
+},
+{
+"id": "Q22",
+"requirement": "REQ-0421",
+"status": "PASS"
+},
+{
+"id": "Q23",
+"requirement": "REQ-0422",
+"status": "PASS"
+},
+{
+"id": "Q24",
+"requirement": "REQ-0423",
+"status": "PASS"
+},
+{
+"id": "Q25",
+"requirement": "REQ-0424",
+"status": "PASS"
+},
+{
+"id": "Q26",
+"requirement": "REQ-0425",
+"status": "PASS"
+},
+{
+"id": "Q27",
+"requirement": "REQ-0426",
+"status": "PASS"
+},
+{
+"id": "Q28",
+"requirement": "REQ-0427",
+"status": "PASS"
+},
+{
+"id": "Q29",
+"requirement": "REQ-0428",
+"status": "PASS"
+},
+{
+"id": "Q30",
+"requirement": "REQ-0429",
+"status": "PASS"
+},
+{
+"id": "Q31",
+"requirement": "REQ-0430",
+"status": "PASS"
+},
+{
+"id": "Q32",
+"requirement": "REQ-0431",
+"status": "PASS"
+},
+{
+"id": "Q33",
+"requirement": "REQ-0432",
+"status": "BLOCKED"
+},
+{
+"id": "Q34",
+"requirement": "REQ-0433",
+"status": "PASS"
+},
+{
+"id": "T01",
+"requirement": "REQ-0208",
+"status": "PASS"
+},
+{
+"id": "T02",
+"requirement": "REQ-0208",
+"status": "PASS"
+},
+{
+"id": "T03",
+"requirement": "REQ-0209",
+"status": "PASS"
+},
+{
+"id": "T04",
+"requirement": "REQ-0209",
+"status": "PASS"
+},
+{
+"id": "T05",
+"requirement": "REQ-0210",
+"status": "PASS"
+},
+{
+"id": "T06",
+"requirement": "REQ-0210",
+"status": "PASS"
+},
+{
+"id": "T07",
+"requirement": "REQ-0211",
+"status": "PASS"
+},
+{
+"id": "T08",
+"requirement": "REQ-0211",
+"status": "PASS"
+},
+{
+"id": "T09",
+"requirement": "REQ-0212",
+"status": "PASS"
+},
+{
+"id": "T10",
+"requirement": "REQ-0212",
+"status": "PASS"
+},
+{
+"id": "T11",
+"requirement": "REQ-0213",
+"status": "PASS"
+},
+{
+"id": "T12",
+"requirement": "REQ-0213",
+"status": "PASS"
+},
+{
+"id": "T13",
+"requirement": "REQ-0214",
+"status": "PASS"
+},
+{
+"id": "T14",
+"requirement": "REQ-0214",
+"status": "PASS"
+},
+{
+"id": "T15",
+"requirement": "REQ-0215",
+"status": "PASS"
+},
+{
+"id": "T16",
+"requirement": "REQ-0215",
+"status": "PASS"
+},
+{
+"id": "T17",
+"requirement": "REQ-0216",
+"status": "PASS"
+},
+{
+"id": "T18",
+"requirement": "REQ-0216",
+"status": "PASS"
+},
+{
+"id": "T19",
+"requirement": "REQ-0217",
+"status": "PASS"
+},
+{
+"id": "T20",
+"requirement": "REQ-0217",
+"status": "PASS"
+},
+{
+"id": "T21",
+"requirement": "REQ-0218",
+"status": "PASS"
+},
+{
+"id": "T22",
+"requirement": "REQ-0218",
+"status": "PASS"
+},
+{
+"id": "T23",
+"requirement": "REQ-0219",
+"status": "PASS"
+},
+{
+"id": "T24",
+"requirement": "REQ-0219",
+"status": "PASS"
+},
+{
+"id": "G01",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G02",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G03",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G04",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G05",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G06",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G07",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G08",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G09",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G10",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G11",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G12",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G13",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G14",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G15",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G16",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G17",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G18",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G19",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G20",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G21",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G22",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G23",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "G24",
+"requirement": "REQ-0352",
+"status": "PASS"
+},
+{
+"id": "GATE-01",
+"requirement": "REQ-0037",
+"status": "PASS"
+},
+{
+"id": "GATE-02",
+"requirement": "REQ-0038",
+"status": "PASS"
+},
+{
+"id": "GATE-03",
+"requirement": "REQ-0039",
+"status": "PASS"
+},
+{
+"id": "GATE-04",
+"requirement": "REQ-0040",
+"status": "PASS"
+},
+{
+"id": "GATE-05",
+"requirement": "REQ-0041",
+"status": "PASS"
+},
+{
+"id": "GATE-06",
+"requirement": "REQ-0042",
+"status": "BLOCKED"
+},
+{
+"id": "GATE-07",
+"requirement": "REQ-0043",
+"status": "FAIL"
+},
+{
+"id": "GATE-08",
+"requirement": "REQ-0044",
+"status": "BLOCKED"
+},
+{
+"id": "GATE-09",
+"requirement": "REQ-0045",
+"status": "BLOCKED"
+},
+{
+"id": "GATE-10",
+"requirement": "REQ-0046",
+"status": "NOT_RUN"
+},
+{
+"id": "GATE-11",
+"requirement": "REQ-0047",
+"status": "BLOCKED"
+}
+]
+}

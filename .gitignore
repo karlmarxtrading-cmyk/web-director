@@ -1,0 +1,23 @@
+node_modules/
+dist/
+src/generated/
+public/assets/
+test-results/
+playwright-report/
+coverage/
+.vite/
+*.log
+.env*
+.dev.vars
+.wrangler/
+.DS_Store
+# Sumber sensitif dan data privat tidak pernah masuk repositori.
+private/
+*.zip
+*.jfif
+*.director.json
+!tests/fixtures/*.director.json
+!examples/*.director.json
+test-results/
+playwright-report/
+public/licenses.txt
