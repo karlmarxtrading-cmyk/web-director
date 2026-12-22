@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-rc.1",
   "candidate": {
-    "commit": "896be05ee3640b85f295deef4e3d9337971e7fc7",
+    "commit": "3bfe4ae5672a51559234f77317819903180546ff",
     "branch": "feature/ui-ux-director-static",
     "repository": "https://github.com/karlmarxtrading-cmyk/web-director",
     "visibility": "public"
@@ -22,11 +22,22 @@
     "backupFormat": 1
   },
   "dist": {
-    "digest": "73c369fed6294a071e624a5f7b78dbf25aba61fcd64fa2aa76df0f25d6e86733",
+    "digest": "ceb4db46dc40d4743ede726d7c3a432dfeb89a4403a8212b2bb0b450b7efcdad",
     "files": 95,
     "inventory": "docs/dist-inventory.json"
   },
-  "ci": null,
+  "ci": {
+    "commit": "3bfe4ae5672a51559234f77317819903180546ff",
+    "url": "https://github.com/karlmarxtrading-cmyk/web-director/actions/runs/50937748296",
+    "jobs": {
+      "Lint, tipe, konten, matriks, unit, integrasi, golden, build identik": "PASS",
+      "WebKit, 35 uji": "PASS",
+      "Performa, 3 uji": "PASS",
+      "Firefox, 35 uji": "PASS",
+      "Chromium, 35 uji": "PASS",
+      "Aksesibilitas, 8 uji": "PASS"
+    }
+  },
   "deployment": null,
   "gates": {
     "GATE-01": "PASS",

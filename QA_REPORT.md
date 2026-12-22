@@ -1,18 +1,18 @@
 # Laporan QA
 
-**Status aktual:** kandidat statis `1.0.0-rc.1` lulus uji lokal, menunggu CI. Belum diterbitkan, belum diuji manusia, belum siap dijual.
+**Status aktual:** kandidat statis `1.0.0-rc.1` lulus uji lokal dan CI di GitHub. Belum diterbitkan, belum diuji manusia, belum siap dijual.
 
 ## Identitas kandidat
 
 | Hal | Nilai |
 |---|---|
-| Commit yang diuji lokal | `896be05ee3640b85f295deef4e3d9337971e7fc7` |
+| Commit yang diuji lokal | `3bfe4ae5672a51559234f77317819903180546ff` |
 | Cabang | `feature/ui-ux-director-static` |
 | Repositori | https://github.com/karlmarxtrading-cmyk/web-director (publik) |
-| Sidik `dist/` | `73c369fed6294a071e624a5f7b78dbf25aba61fcd64fa2aa76df0f25d6e86733` (95 berkas) |
+| Sidik `dist/` | `ceb4db46dc40d4743ede726d7c3a432dfeb89a4403a8212b2bb0b450b7efcdad` (95 berkas) |
 | URL host, ID deployment, mode akses | belum tersedia |
 
-Commit sesudahnya pada cabang ini menambah laporan. Sidik `dist/` membuktikan hasil build tidak berubah.
+Commit sesudahnya pada cabang ini hanya menambah laporan. Sidik `dist/` membuktikan hasil build tidak berubah.
 
 ## Uji yang dijalankan
 
@@ -20,10 +20,10 @@ Dari salinan bersih dengan `npm ci`, Linux, Node 22.24.0.
 
 | Kelompok | Jumlah | PASS | FAIL |
 |---|---|---|---|
-| Unit | 241 | 241 | 0 |
+| Unit | 247 | 247 | 0 |
 | Integrasi | 32 | 32 | 0 |
 | Dokumen acuan | 1 | 1 | 0 |
-| Alur browser, Chromium | 34 | 34 | 0 |
+| Alur browser, Chromium | 35 | 35 | 0 |
 | Aksesibilitas otomatis | 8 | 8 | 0 |
 | Performa | 3 | 3 | 0 |
 
@@ -31,18 +31,23 @@ Lint, tipe, validasi konten, validasi matriks dan pemeriksaan `dist/` juga lolos
 
 ### GitHub Actions
 
-
+Dijalankan pada `3bfe4ae5672a51559234f77317819903180546ff`: https://github.com/karlmarxtrading-cmyk/web-director/actions/runs/50937748296
 
 | Pekerjaan | Hasil |
 |---|---|
-| Semua | NOT_RUN, menunggu GitHub Actions |
+| Lint, tipe, konten, matriks, unit, integrasi, golden, build identik | PASS |
+| WebKit, 35 uji | PASS |
+| Performa, 3 uji | PASS |
+| Firefox, 35 uji | PASS |
+| Chromium, 35 uji | PASS |
+| Aksesibilitas, 8 uji | PASS |
 
 ## Status persyaratan
 
 | Kelompok | Jumlah | PASS | FAIL | BLOCKED | NOT_RUN | N/A |
 |---|---|---|---|---|---|---|
-| Persyaratan REQ | 458 | 408 | 3 | 30 | 16 | 1 |
-| Kriteria AC | 332 | 291 | 3 | 26 | 12 | 0 |
+| Persyaratan REQ | 458 | 415 | 3 | 30 | 9 | 1 |
+| Kriteria AC | 332 | 298 | 3 | 26 | 5 | 0 |
 | Keputusan D01–D18 | 18 | 18 | 0 | 0 | 0 | 0 |
 | Bacaan B01–B10 | 10 | 10 | 0 | 0 | 0 | 0 |
 | Alur F01–F10 | 10 | 10 | 0 | 0 | 0 | 0 |
@@ -50,7 +55,7 @@ Lint, tipe, validasi konten, validasi matriks dan pemeriksaan `dist/` juga lolos
 | Modul M01–M12 | 12 | 12 | 0 | 0 | 0 | 0 |
 | Engine E01–E24 | 24 | 24 | 0 | 0 | 0 | 0 |
 | Aturan R01–R23 | 23 | 23 | 0 | 0 | 0 | 0 |
-| Skenario Q01–Q34 | 34 | 31 | 0 | 2 | 1 | 0 |
+| Skenario Q01–Q34 | 34 | 32 | 0 | 2 | 0 | 0 |
 | Pustaka G01–G24 | 24 | 24 | 0 | 0 | 0 | 0 |
 
 Status AC memakai hasil terlemah dari persyaratan yang dicakupnya. PASS bermetode "tinjauan" dalam [matriks](docs/traceability.json) berarti isi diperiksa, tanpa uji otomatis.
@@ -75,14 +80,14 @@ Status AC memakai hasil terlemah dari persyaratan yang dicakupnya. PASS bermetod
 
 | Ukuran | Hasil | Batas | Sampel |
 |---|---|---|---|
-| JS awal (gzip) | 191.3 KiB | 250 KiB | build |
-| Muat awal | 292.3 KiB | 800 KiB | build |
-| LCP, median | 1.20 dtk | 2,5 dtk | 5 |
+| JS awal (gzip) | 191.4 KiB | 250 KiB | build |
+| Muat awal | 292.4 KiB | 800 KiB | build |
+| LCP, median | 1.21 dtk | 2,5 dtk | 5 |
 | CLS, median | 0.011 | 0,1 | 5 |
-| Memilih desain, p95 | 27 ms | 150 ms | 50 |
-| Mengetik, proyek 1.000 bagian, p95 | 78 ms | 150 ms | 50 |
-| Membuka bagian, proyek 1.000 bagian, p95 | 25 ms | 150 ms | 50 |
-| Periksa dan kompilasi, 50 halaman, 1.000 bagian, 2.000 tindakan, p95 | 361 ms | 1.000 ms | 20 |
+| Memilih desain, p95 | 25 ms | 150 ms | 50 |
+| Mengetik, proyek 1.000 bagian, p95 | 80 ms | 150 ms | 50 |
+| Membuka bagian, proyek 1.000 bagian, p95 | 22 ms | 150 ms | 50 |
+| Periksa dan kompilasi, 50 halaman, 1.000 bagian, 2.000 tindakan, p95 | 335 ms | 1.000 ms | 20 |
 
 Pemeriksaan dan kompilasi berjalan dalam satu panggilan worker, jadi nilai gabungannya dibandingkan dengan batas yang lebih ketat. Pembuatan Blob tidak termasuk; ukurannya puluhan kilobita. Diukur di mesin lab, bukan ponsel nyata. Sampel mentah: [performa.json](artifacts/1.0.0-rc.1/performa.json).
 
@@ -93,11 +98,18 @@ Pemeriksaan dan kompilasi berjalan dalam satu panggilan worker, jadi nilai gabun
 | P1 | Berpindah proyek saat penyimpanan gagal dapat menghilangkan pekerjaan | `app.test.tsx` |
 | P1 | Mengubah jenis tindakan mematikan pencegahan klik ganda, sehingga kriteria gagal hilang dari dokumen | `model.test.ts` |
 | P1 | Pada ponsel, tombol Lanjut tidak muncul bila tujuan diisi tanpa menggulir | `a11y.spec.ts` |
+| P1 | Alamat surel dan web dalam label menjadi tautan aktif di dokumen unduhan | `text.test.ts` |
 | P2 | Nomor bagian di ponsel berbeda dari nomor formulir (T06) | `editor.spec.ts` Q02 |
 | P2 | Tautan bab langsung kehilangan fokus setelah muat | `reading.spec.ts` Q27 |
 | P2 | "Kembali ke pekerjaan saya" gagal untuk sebagian isian | `reading.spec.ts` Q28 |
 | P2 | Tata letak bergeser saat editor dimuat, CLS 0,131 menjadi 0.011 | `budget.spec.ts` |
 | P2 | Nama tombol bagi pembaca layar berbeda dari teks yang terlihat | `a11y.spec.ts` |
+
+Kegagalan yang berasal dari alat uji, bukan aplikasi:
+
+- Klik sintetis WebKit meleset saat halaman masih bergulir halus. Gulir halus dimatikan pada uji alur. Sesudahnya 8 dari 8 putaran penuh lolos.
+- Playwright Firefox kadang tidak menerima peristiwa `load` bila server mengirim COOP, padahal halaman selesai dimuat (3 dari 7 putaran). Server uji Firefox melewatkan header itu saja, dan 8 dari 8 putaran lolos. Header rilis tetap lengkap dan diuji tersendiri.
+- Emulasi luring WebKit menolak gambar `blob:` lokal. Uji luring kini mematikan server sungguhan, dan lolos di ketiga mesin browser.
 
 Tidak ada P0 atau P1 yang diketahui masih terbuka.
 

@@ -1,5 +1,5 @@
 {
-"commit": "896be05ee3640b85f295deef4e3d9337971e7fc7",
+"commit": "3bfe4ae5672a51559234f77317819903180546ff",
 "lingkungan": {
 "node": "22.24.0",
 "npm": "10.9.9",
@@ -9,7 +9,7 @@
 },
 "ringkasan": {
 "unit": {
-"PASS": 241
+"PASS": 247
 },
 "integration": {
 "PASS": 32
@@ -18,7 +18,7 @@
 "PASS": 1
 },
 "chromium": {
-"PASS": 34
+"PASS": 35
 },
 "a11y": {
 "PASS": 8
@@ -32,7 +32,7 @@
 "kelompok": "unit",
 "kasus": "katalog memuat E01–E24 unik tanpa cacat",
 "status": "PASS",
-"ms": 3
+"ms": 7
 },
 {
 "kelompok": "unit",
@@ -44,19 +44,19 @@
 "kelompok": "unit",
 "kasus": "E01 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 60
+"ms": 87
 },
 {
 "kelompok": "unit",
 "kasus": "E01 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 47
+"ms": 71
 },
 {
 "kelompok": "unit",
 "kasus": "E01 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 16
+"ms": 27
 },
 {
 "kelompok": "unit",
@@ -68,43 +68,43 @@
 "kelompok": "unit",
 "kasus": "E02 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 8
+"ms": 14
 },
 {
 "kelompok": "unit",
 "kasus": "E02 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 20
+"ms": 55
 },
 {
 "kelompok": "unit",
 "kasus": "E02 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 10
+"ms": 28
 },
 {
 "kelompok": "unit",
 "kasus": "E03 pilihan: aktif, tercatat dan tidak menyalakan kemampuan lain",
 "status": "PASS",
-"ms": 0
+"ms": 11
 },
 {
 "kelompok": "unit",
 "kasus": "E03 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 6
+"ms": 20
 },
 {
 "kelompok": "unit",
 "kasus": "E03 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 31
+"ms": 44
 },
 {
 "kelompok": "unit",
 "kasus": "E03 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 9
+"ms": 16
 },
 {
 "kelompok": "unit",
@@ -116,19 +116,19 @@
 "kelompok": "unit",
 "kasus": "E04 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 14
+"ms": 22
 },
 {
 "kelompok": "unit",
 "kasus": "E04 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 42
+"ms": 49
 },
 {
 "kelompok": "unit",
 "kasus": "E04 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 12
+"ms": 16
 },
 {
 "kelompok": "unit",
@@ -140,19 +140,19 @@
 "kelompok": "unit",
 "kasus": "E05 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 6
+"ms": 13
 },
 {
 "kelompok": "unit",
 "kasus": "E05 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 53
+"ms": 30
 },
 {
 "kelompok": "unit",
 "kasus": "E05 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 7
+"ms": 15
 },
 {
 "kelompok": "unit",
@@ -164,19 +164,19 @@
 "kelompok": "unit",
 "kasus": "E06 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 6
+"ms": 14
 },
 {
 "kelompok": "unit",
 "kasus": "E06 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 13
+"ms": 23
 },
 {
 "kelompok": "unit",
 "kasus": "E06 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 12
+"ms": 16
 },
 {
 "kelompok": "unit",
@@ -188,19 +188,19 @@
 "kelompok": "unit",
 "kasus": "E07 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 6
+"ms": 15
 },
 {
 "kelompok": "unit",
 "kasus": "E07 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 11
+"ms": 24
 },
 {
 "kelompok": "unit",
 "kasus": "E07 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 6
+"ms": 10
 },
 {
 "kelompok": "unit",
@@ -212,37 +212,37 @@
 "kelompok": "unit",
 "kasus": "E08 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 15
+"ms": 20
 },
 {
 "kelompok": "unit",
 "kasus": "E08 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 27
+"ms": 41
 },
 {
 "kelompok": "unit",
 "kasus": "E08 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 10
+"ms": 8
 },
 {
 "kelompok": "unit",
 "kasus": "E09 pilihan: aktif, tercatat dan tidak menyalakan kemampuan lain",
 "status": "PASS",
-"ms": 2
+"ms": 0
 },
 {
 "kelompok": "unit",
 "kasus": "E09 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 7
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "E09 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 17
+"ms": 14
 },
 {
 "kelompok": "unit",
@@ -260,25 +260,25 @@
 "kelompok": "unit",
 "kasus": "E10 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 12
+"ms": 8
 },
 {
 "kelompok": "unit",
 "kasus": "E10 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 29
+"ms": 24
 },
 {
 "kelompok": "unit",
 "kasus": "E10 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 8
+"ms": 13
 },
 {
 "kelompok": "unit",
 "kasus": "E11 pilihan: aktif, tercatat dan tidak menyalakan kemampuan lain",
 "status": "PASS",
-"ms": 2
+"ms": 0
 },
 {
 "kelompok": "unit",
@@ -290,13 +290,13 @@
 "kelompok": "unit",
 "kasus": "E11 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 27
+"ms": 19
 },
 {
 "kelompok": "unit",
 "kasus": "E11 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 16
+"ms": 8
 },
 {
 "kelompok": "unit",
@@ -308,19 +308,19 @@
 "kelompok": "unit",
 "kasus": "E12 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 17
+"ms": 7
 },
 {
 "kelompok": "unit",
 "kasus": "E12 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 28
+"ms": 30
 },
 {
 "kelompok": "unit",
 "kasus": "E12 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 25
+"ms": 9
 },
 {
 "kelompok": "unit",
@@ -332,13 +332,13 @@
 "kelompok": "unit",
 "kasus": "E13 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 11
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "E13 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 24
+"ms": 14
 },
 {
 "kelompok": "unit",
@@ -356,19 +356,19 @@
 "kelompok": "unit",
 "kasus": "E14 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 8
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "E14 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 15
+"ms": 16
 },
 {
 "kelompok": "unit",
 "kasus": "E14 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 8
+"ms": 10
 },
 {
 "kelompok": "unit",
@@ -386,7 +386,7 @@
 "kelompok": "unit",
 "kasus": "E15 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 31
+"ms": 27
 },
 {
 "kelompok": "unit",
@@ -404,43 +404,43 @@
 "kelompok": "unit",
 "kasus": "E16 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 14
+"ms": 8
 },
 {
 "kelompok": "unit",
 "kasus": "E16 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 35
+"ms": 19
 },
 {
 "kelompok": "unit",
 "kasus": "E16 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 11
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "E17 pilihan: aktif, tercatat dan tidak menyalakan kemampuan lain",
 "status": "PASS",
-"ms": 4
+"ms": 0
 },
 {
 "kelompok": "unit",
 "kasus": "E17 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 13
+"ms": 7
 },
 {
 "kelompok": "unit",
 "kasus": "E17 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 37
+"ms": 30
 },
 {
 "kelompok": "unit",
 "kasus": "E17 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 17
+"ms": 7
 },
 {
 "kelompok": "unit",
@@ -452,19 +452,19 @@
 "kelompok": "unit",
 "kasus": "E18 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 17
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "E18 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 31
+"ms": 20
 },
 {
 "kelompok": "unit",
 "kasus": "E18 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 28
+"ms": 15
 },
 {
 "kelompok": "unit",
@@ -476,19 +476,19 @@
 "kelompok": "unit",
 "kasus": "E19 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 11
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "E19 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 42
+"ms": 36
 },
 {
 "kelompok": "unit",
 "kasus": "E19 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 30
+"ms": 7
 },
 {
 "kelompok": "unit",
@@ -500,19 +500,19 @@
 "kelompok": "unit",
 "kasus": "E20 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 23
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "E20 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 14
+"ms": 12
 },
 {
 "kelompok": "unit",
 "kasus": "E20 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 14
+"ms": 7
 },
 {
 "kelompok": "unit",
@@ -524,19 +524,19 @@
 "kelompok": "unit",
 "kasus": "E21 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 21
+"ms": 10
 },
 {
 "kelompok": "unit",
 "kasus": "E21 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 60
+"ms": 32
 },
 {
 "kelompok": "unit",
 "kasus": "E21 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 33
+"ms": 21
 },
 {
 "kelompok": "unit",
@@ -548,19 +548,19 @@
 "kelompok": "unit",
 "kasus": "E22 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 23
+"ms": 16
 },
 {
 "kelompok": "unit",
 "kasus": "E22 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 34
+"ms": 16
 },
 {
 "kelompok": "unit",
 "kasus": "E22 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 14
+"ms": 7
 },
 {
 "kelompok": "unit",
@@ -572,19 +572,19 @@
 "kelompok": "unit",
 "kasus": "E23 konfigurasi: setiap isian yang kosong ditahan, setelah lengkap tidak lagi",
 "status": "PASS",
-"ms": 23
+"ms": 8
 },
 {
 "kelompok": "unit",
 "kasus": "E23 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 24
+"ms": 25
 },
 {
 "kelompok": "unit",
 "kasus": "E23 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 7
+"ms": 15
 },
 {
 "kelompok": "unit",
@@ -602,13 +602,13 @@
 "kelompok": "unit",
 "kasus": "E24 hubungan: dua arah dengan tindakan dan muncul di dokumen",
 "status": "PASS",
-"ms": 24
+"ms": 27
 },
 {
 "kelompok": "unit",
 "kasus": "E24 pelepasan: hubungan putus, isian tersimpan, dokumen bersih",
 "status": "PASS",
-"ms": 10
+"ms": 12
 },
 {
 "kelompok": "unit",
@@ -632,7 +632,7 @@
 "kelompok": "unit",
 "kasus": "setiap jenis tindakan menunjuk engine yang ada dan rekomendasi memberi alasan",
 "status": "PASS",
-"ms": 12
+"ms": 14
 },
 {
 "kelompok": "unit",
@@ -644,7 +644,7 @@
 "kelompok": "unit",
 "kasus": "reducer urutan edit acak menjaga invarian, ID tetap, revisi naik satu dan undo kembali tepat",
 "status": "PASS",
-"ms": 186
+"ms": 211
 },
 {
 "kelompok": "unit",
@@ -656,55 +656,55 @@
 "kelompok": "unit",
 "kasus": "reducer Q04: navigasi bersama di tiga halaman lalu satu dipisahkan",
 "status": "PASS",
-"ms": 18
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "reducer Q05: ganti nama dan urutan tidak mengubah tujuan, hapus ditolak tanpa keputusan",
 "status": "PASS",
-"ms": 16
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "reducer nama proyek tidak membatalkan pemeriksaan UI",
 "status": "PASS",
-"ms": 9
+"ms": 7
 },
 {
 "kelompok": "unit",
 "kasus": "graf halaman keterjangkauan dan penyelesaian cocok dengan pembanding",
 "status": "PASS",
-"ms": 446
+"ms": 496
 },
 {
 "kelompok": "unit",
 "kasus": "graf halaman Q06: peran tanpa akses ke halaman tugas ditandai",
 "status": "PASS",
-"ms": 20
+"ms": 8
 },
 {
 "kelompok": "unit",
 "kasus": "desain 24 desain, dua per tugas, kontras contoh memenuhi 4,5:1",
 "status": "PASS",
-"ms": 1
+"ms": 2
 },
 {
 "kelompok": "unit",
 "kasus": "desain T01: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 25
+"ms": 11
 },
 {
 "kelompok": "unit",
 "kasus": "desain T02: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 19
+"ms": 14
 },
 {
 "kelompok": "unit",
 "kasus": "desain T03: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 8
+"ms": 2
 },
 {
 "kelompok": "unit",
@@ -716,7 +716,7 @@
 "kelompok": "unit",
 "kasus": "desain T05: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 5
+"ms": 4
 },
 {
 "kelompok": "unit",
@@ -728,67 +728,67 @@
 "kelompok": "unit",
 "kasus": "desain T07: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 18
+"ms": 12
 },
 {
 "kelompok": "unit",
 "kasus": "desain T08: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 3
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "desain T09: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 10
+"ms": 4
 },
 {
 "kelompok": "unit",
 "kasus": "desain T10: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 14
+"ms": 23
 },
 {
 "kelompok": "unit",
 "kasus": "desain T11: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 9
+"ms": 2
 },
 {
 "kelompok": "unit",
 "kasus": "desain T12: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 2
+"ms": 14
 },
 {
 "kelompok": "unit",
 "kasus": "desain T13: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 16
+"ms": 12
 },
 {
 "kelompok": "unit",
 "kasus": "desain T14: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 8
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "desain T15: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 5
+"ms": 2
 },
 {
 "kelompok": "unit",
 "kasus": "desain T16: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 2
+"ms": 3
 },
 {
 "kelompok": "unit",
 "kasus": "desain T17: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 7
+"ms": 2
 },
 {
 "kelompok": "unit",
@@ -800,43 +800,43 @@
 "kelompok": "unit",
 "kasus": "desain T19: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 4
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "desain T20: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 10
+"ms": 5
 },
 {
 "kelompok": "unit",
 "kasus": "desain T21: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 6
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "desain T22: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 6
+"ms": 3
 },
 {
 "kelompok": "unit",
 "kasus": "desain T23: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 5
+"ms": 2
 },
 {
 "kelompok": "unit",
 "kasus": "desain T24: geometri, aturan SVG dan area khusus",
 "status": "PASS",
-"ms": 5
+"ms": 4
 },
 {
 "kelompok": "unit",
 "kasus": "desain komposisi sama untuk masukan sama, titik nomor sama dengan geometri",
 "status": "PASS",
-"ms": 6
+"ms": 9
 },
 {
 "kelompok": "unit",
@@ -848,7 +848,7 @@
 "kelompok": "unit",
 "kasus": "desain §12: T08 ke T07 mencocokkan filter dan kartu, A002 tetap ke P002",
 "status": "PASS",
-"ms": 8
+"ms": 5
 },
 {
 "kelompok": "unit",
@@ -860,31 +860,31 @@
 "kelompok": "unit",
 "kasus": "kasus uji mencakup tepat 23 aturan",
 "status": "PASS",
-"ms": 6
+"ms": 2
 },
 {
 "kelompok": "unit",
 "kasus": "contoh §12 lolos tanpa temuan",
 "status": "PASS",
-"ms": 38
+"ms": 57
 },
 {
 "kelompok": "unit",
 "kasus": "R01 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 23
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "R01 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 17
+"ms": 18
 },
 {
 "kelompok": "unit",
 "kasus": "R01 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 12
+"ms": 6
 },
 {
 "kelompok": "unit",
@@ -896,25 +896,25 @@
 "kelompok": "unit",
 "kasus": "R02 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 6
+"ms": 13
 },
 {
 "kelompok": "unit",
 "kasus": "R02 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 8
+"ms": 7
 },
 {
 "kelompok": "unit",
 "kasus": "R03 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 6
+"ms": 13
 },
 {
 "kelompok": "unit",
 "kasus": "R03 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 6
+"ms": 7
 },
 {
 "kelompok": "unit",
@@ -926,7 +926,7 @@
 "kelompok": "unit",
 "kasus": "R04 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 5
+"ms": 6
 },
 {
 "kelompok": "unit",
@@ -944,19 +944,19 @@
 "kelompok": "unit",
 "kasus": "R05 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 10
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "R05 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 12
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "R05 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 6
+"ms": 5
 },
 {
 "kelompok": "unit",
@@ -974,7 +974,7 @@
 "kelompok": "unit",
 "kasus": "R06 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 11
+"ms": 9
 },
 {
 "kelompok": "unit",
@@ -986,19 +986,19 @@
 "kelompok": "unit",
 "kasus": "R07 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 6
+"ms": 5
 },
 {
 "kelompok": "unit",
 "kasus": "R07 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 12
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "R08 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 9
+"ms": 5
 },
 {
 "kelompok": "unit",
@@ -1010,31 +1010,31 @@
 "kelompok": "unit",
 "kasus": "R08 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 6
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "R09 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 5
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "R09 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 7
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "R09 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 13
+"ms": 7
 },
 {
 "kelompok": "unit",
 "kasus": "R10 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 5
+"ms": 6
 },
 {
 "kelompok": "unit",
@@ -1052,19 +1052,19 @@
 "kelompok": "unit",
 "kasus": "R11 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 10
+"ms": 13
 },
 {
 "kelompok": "unit",
 "kasus": "R11 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 8
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "R11 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 9
+"ms": 8
 },
 {
 "kelompok": "unit",
@@ -1076,31 +1076,31 @@
 "kelompok": "unit",
 "kasus": "R12 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 7
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "R12 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 8
+"ms": 7
 },
 {
 "kelompok": "unit",
 "kasus": "R13 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 9
+"ms": 5
 },
 {
 "kelompok": "unit",
 "kasus": "R13 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 13
+"ms": 7
 },
 {
 "kelompok": "unit",
 "kasus": "R13 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 9
+"ms": 7
 },
 {
 "kelompok": "unit",
@@ -1112,25 +1112,25 @@
 "kelompok": "unit",
 "kasus": "R14 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 7
+"ms": 5
 },
 {
 "kelompok": "unit",
 "kasus": "R14 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 10
+"ms": 7
 },
 {
 "kelompok": "unit",
 "kasus": "R15 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 7
+"ms": 8
 },
 {
 "kelompok": "unit",
 "kasus": "R15 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 7
+"ms": 5
 },
 {
 "kelompok": "unit",
@@ -1142,13 +1142,13 @@
 "kelompok": "unit",
 "kasus": "R16 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 7
+"ms": 11
 },
 {
 "kelompok": "unit",
 "kasus": "R16 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 6
+"ms": 9
 },
 {
 "kelompok": "unit",
@@ -1160,85 +1160,85 @@
 "kelompok": "unit",
 "kasus": "R17 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 6
+"ms": 5
 },
 {
 "kelompok": "unit",
 "kasus": "R17 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 8
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "R17 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 8
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "R18 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 8
+"ms": 4
 },
 {
 "kelompok": "unit",
 "kasus": "R18 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 10
+"ms": 11
 },
 {
 "kelompok": "unit",
 "kasus": "R18 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 8
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "R19 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 9
+"ms": 8
 },
 {
 "kelompok": "unit",
 "kasus": "R19 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 6
+"ms": 5
 },
 {
 "kelompok": "unit",
 "kasus": "R19 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 6
+"ms": 5
 },
 {
 "kelompok": "unit",
 "kasus": "R20 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 7
+"ms": 6
 },
 {
 "kelompok": "unit",
 "kasus": "R20 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 5
+"ms": 13
 },
 {
 "kelompok": "unit",
 "kasus": "R20 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 19
+"ms": 14
 },
 {
 "kelompok": "unit",
 "kasus": "R21 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 11
+"ms": 10
 },
 {
 "kelompok": "unit",
 "kasus": "R21 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 14
+"ms": 10
 },
 {
 "kelompok": "unit",
@@ -1250,31 +1250,31 @@
 "kelompok": "unit",
 "kasus": "R22 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 5
+"ms": 4
 },
 {
 "kelompok": "unit",
 "kasus": "R22 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 12
+"ms": 5
 },
 {
 "kelompok": "unit",
 "kasus": "R22 pemulihan: penyelesaian menghilangkan temuan",
 "status": "PASS",
-"ms": 6
+"ms": 7
 },
 {
 "kelompok": "unit",
 "kasus": "R23 positif: proyek sah tidak memicu aturan",
 "status": "PASS",
-"ms": 20
+"ms": 12
 },
 {
 "kelompok": "unit",
 "kasus": "R23 negatif: pelanggaran memicu aturan dengan sumber, akibat dan jalan keluar",
 "status": "PASS",
-"ms": 10
+"ms": 5
 },
 {
 "kelompok": "unit",
@@ -1286,7 +1286,7 @@
 "kelompok": "unit",
 "kasus": "gabungan Q07: menyelesaikan pembayaran tidak menghapus konflik cloud",
 "status": "PASS",
-"ms": 14
+"ms": 19
 },
 {
 "kelompok": "unit",
@@ -1298,37 +1298,37 @@
 "kelompok": "unit",
 "kasus": "gabungan keputusan hanya diterima untuk aturan yang memang dapat diputuskan",
 "status": "PASS",
-"ms": 9
+"ms": 14
 },
 {
 "kelompok": "unit",
 "kasus": "gabungan setiap perubahan isi membatalkan centang peninjauan",
 "status": "PASS",
-"ms": 8
+"ms": 9
 },
 {
 "kelompok": "unit",
 "kasus": "gabungan hasil evaluasi deterministik dan bebas urutan objek",
 "status": "PASS",
-"ms": 8
+"ms": 14
 },
 {
 "kelompok": "unit",
 "kasus": "gabungan evaluasi tidak mengubah masukan",
 "status": "PASS",
-"ms": 6
+"ms": 17
 },
 {
 "kelompok": "unit",
 "kasus": "Q22 skala §8 lolos, 30 undo dan redo kembali konsisten, cadangan di bawah batas",
 "status": "PASS",
-"ms": 9244
+"ms": 7947
 },
 {
 "kelompok": "unit",
 "kasus": "batas teks (Q01) tujuan 0",
 "status": "PASS",
-"ms": 7
+"ms": 9
 },
 {
 "kelompok": "unit",
@@ -1376,7 +1376,7 @@
 "kelompok": "unit",
 "kasus": "nama dibandingkan tanpa beda kapital, spasi dan bentuk Unicode",
 "status": "PASS",
-"ms": 1
+"ms": 4
 },
 {
 "kelompok": "unit",
@@ -1406,7 +1406,7 @@
 "kelompok": "unit",
 "kasus": "slug ../../etc",
 "status": "PASS",
-"ms": 12
+"ms": 0
 },
 {
 "kelompok": "unit",
@@ -1454,73 +1454,109 @@
 "kelompok": "unit",
 "kasus": "JSON kanonik tidak bergantung urutan kunci",
 "status": "PASS",
-"ms": 99
+"ms": 89
 },
 {
 "kelompok": "unit",
 "kasus": "teks pengguna selalu menjadi data (Q15) label pendek tidak pernah membentuk struktur",
 "status": "PASS",
-"ms": 861
+"ms": 1285
+},
+{
+"kelompok": "unit",
+"kasus": "teks pengguna selalu menjadi data (Q15) alamat a@a.a tidak menjadi tautan, juga di tabel",
+"status": "PASS",
+"ms": 2
+},
+{
+"kelompok": "unit",
+"kasus": "teks pengguna selalu menjadi data (Q15) alamat www.a.com tidak menjadi tautan, juga di tabel",
+"status": "PASS",
+"ms": 1
+},
+{
+"kelompok": "unit",
+"kasus": "teks pengguna selalu menjadi data (Q15) alamat http://a.com/x_y tidak menjadi tautan, juga di tabel",
+"status": "PASS",
+"ms": 4
+},
+{
+"kelompok": "unit",
+"kasus": "teks pengguna selalu menjadi data (Q15) alamat (https://a.com) tidak menjadi tautan, juga di tabel",
+"status": "PASS",
+"ms": 9
+},
+{
+"kelompok": "unit",
+"kasus": "teks pengguna selalu menjadi data (Q15) alamat mailto:a@b.co tidak menjadi tautan, juga di tabel",
+"status": "PASS",
+"ms": 1
+},
+{
+"kelompok": "unit",
+"kasus": "teks pengguna selalu menjadi data (Q15) alamat x|a@b.co|`c@d.id` tidak menjadi tautan, juga di tabel",
+"status": "PASS",
+"ms": 1
 },
 {
 "kelompok": "unit",
 "kasus": "teks pengguna selalu menjadi data (Q15) pagar literal tidak dapat ditutup dari dalam",
 "status": "PASS",
-"ms": 402
+"ms": 445
 },
 {
 "kelompok": "unit",
 "kasus": "teks pengguna selalu menjadi data (Q15) proyek dengan isian berbahaya tetap menghasilkan 12 bagian yang sama",
 "status": "PASS",
-"ms": 202
+"ms": 227
 },
 {
 "kelompok": "integration",
 "kasus": "tujuan kosong ditahan, lalu halaman pertama terbuka dengan fokus pada nama",
 "status": "PASS",
-"ms": 1374
+"ms": 1551
 },
 {
 "kelompok": "integration",
 "kasus": "ekspor tidak mengubah revisi, revisi baru menandai hasil lama, undo kembali",
 "status": "PASS",
-"ms": 86
+"ms": 92
 },
 {
 "kelompok": "integration",
 "kasus": "pekerjaan yang gagal disimpan tidak dapat ditinggalkan tanpa cadangan",
 "status": "PASS",
-"ms": 80
+"ms": 79
 },
 {
 "kelompok": "integration",
 "kasus": "cadangan Q21: ekspor lalu impor setara dan menghasilkan PRD sama",
 "status": "PASS",
-"ms": 42
+"ms": 64
 },
 {
 "kelompok": "integration",
 "kasus": "cadangan proyek yang lolos juga memenuhi skema final",
 "status": "PASS",
-"ms": 17
+"ms": 9
 },
 {
 "kelompok": "integration",
 "kasus": "cadangan dari skema 1 dimigrasikan dengan penjelasan",
 "status": "PASS",
-"ms": 3
+"ms": 26
 },
 {
 "kelompok": "integration",
 "kasus": "cadangan versi masa depan dan katalog lain hanya dapat dilihat",
 "status": "PASS",
-"ms": 21
+"ms": 8
 },
 {
 "kelompok": "integration",
 "kasus": "cadangan Q14 bukan JSON ditolak",
 "status": "PASS",
-"ms": 3
+"ms": 2
 },
 {
 "kelompok": "integration",
@@ -1544,7 +1580,7 @@
 "kelompok": "integration",
 "kasus": "cadangan Q14 kunci berbahaya ditolak",
 "status": "PASS",
-"ms": 0
+"ms": 1
 },
 {
 "kelompok": "integration",
@@ -1556,7 +1592,7 @@
 "kelompok": "integration",
 "kasus": "cadangan Q14 terlalu besar ditolak",
 "status": "PASS",
-"ms": 25
+"ms": 42
 },
 {
 "kelompok": "integration",
@@ -1568,7 +1604,7 @@
 "kelompok": "integration",
 "kasus": "cadangan Q14 rujukan yatim ditolak",
 "status": "PASS",
-"ms": 1
+"ms": 4
 },
 {
 "kelompok": "integration",
@@ -1580,13 +1616,13 @@
 "kelompok": "integration",
 "kasus": "cadangan Q14 alamat aktif ditolak",
 "status": "PASS",
-"ms": 3
+"ms": 1
 },
 {
 "kelompok": "integration",
 "kasus": "cadangan Q14 konfigurasi asing ditolak",
 "status": "PASS",
-"ms": 1
+"ms": 9
 },
 {
 "kelompok": "integration",
@@ -1598,25 +1634,25 @@
 "kelompok": "integration",
 "kasus": "repository Q12: revisi yang sudah commit pulih setelah dibuka ulang",
 "status": "PASS",
-"ms": 115
+"ms": 102
 },
 {
 "kelompok": "integration",
 "kasus": "repository Q13: tab kedua dari basis sama tidak menimpa",
 "status": "PASS",
-"ms": 28
+"ms": 34
 },
 {
 "kelompok": "integration",
 "kasus": "repository Q24: menghapus satu proyek membersihkan titik pulihnya dan tidak menyentuh proyek lain",
 "status": "PASS",
-"ms": 21
+"ms": 70
 },
 {
 "kelompok": "integration",
 "kasus": "repository hanya sepuluh titik pulih terbaru disimpan",
 "status": "PASS",
-"ms": 51
+"ms": 53
 },
 {
 "kelompok": "integration",
@@ -1628,37 +1664,37 @@
 "kelompok": "integration",
 "kasus": "antrean simpan ketikan digabung, paling lama 1,5 detik",
 "status": "PASS",
-"ms": 10
+"ms": 14
 },
 {
 "kelompok": "integration",
 "kasus": "antrean simpan Q12: kuota penuh beralih ke memori lalu coba lagi menyimpan revisi terbaru",
 "status": "PASS",
-"ms": 58
+"ms": 59
 },
 {
 "kelompok": "integration",
 "kasus": "antrean simpan perubahan dari tab lain menghentikan penulisan",
 "status": "PASS",
-"ms": 9
+"ms": 19
 },
 {
 "kelompok": "integration",
 "kasus": "pemeriksa hasil worker sama dengan jalur utama",
 "status": "PASS",
-"ms": 57
+"ms": 53
 },
 {
 "kelompok": "integration",
 "kasus": "pemeriksa Q17: jawaban revisi atau permintaan lama diabaikan",
 "status": "PASS",
-"ms": 7
+"ms": 20
 },
 {
 "kelompok": "integration",
 "kasus": "pemeriksa worker rusak atau diam jatuh ke jalur utama",
 "status": "PASS",
-"ms": 46
+"ms": 49
 },
 {
 "kelompok": "integration",
@@ -1670,277 +1706,283 @@
 "kelompok": "golden",
 "kasus": "dokumen §12 sama persis dengan golden dan deterministik",
 "status": "PASS",
-"ms": 70
+"ms": 61
 },
 {
 "kelompok": "chromium",
 "kasus": "Q01 tujuan spasi, tepat batas dan lewat batas",
 "status": "PASS",
-"ms": 1803
+"ms": 1724
 },
 {
 "kelompok": "chromium",
 "kasus": "Q03 dan §12: ganti desain dengan pratinjau dampak, batal, setuju, urungkan",
 "status": "PASS",
-"ms": 3554
+"ms": 3295
 },
 {
 "kelompok": "chromium",
 "kasus": "Q05 hapus halaman menampilkan dampak, batal utuh, pindah tujuan sah",
 "status": "PASS",
-"ms": 8801
+"ms": 3604
 },
 {
 "kelompok": "chromium",
 "kasus": "Q07 pembayaran dan cloud adalah dua konflik terpisah, keputusan mencatat alasan",
 "status": "PASS",
-"ms": 3667
+"ms": 2490
 },
 {
 "kelompok": "chromium",
 "kasus": "§12 akun wajib memicu R23, dibatalkan, PRD tidak menyebut login",
 "status": "PASS",
-"ms": 3343
+"ms": 2506
 },
 {
 "kelompok": "chromium",
 "kasus": "Q09 satu halaman tanpa engine",
 "status": "PASS",
-"ms": 4043
+"ms": 1949
 },
 {
 "kelompok": "chromium",
 "kasus": "Q11 dan Q33 luring setelah persiapan: desain baru, bab baru, ekspor tanpa permintaan",
 "status": "PASS",
-"ms": 5649
+"ms": 4498
 },
 {
 "kelompok": "chromium",
 "kasus": "Q12 refresh memulihkan, penyimpanan ditolak memakai memori",
 "status": "PASS",
-"ms": 2410
+"ms": 2295
 },
 {
 "kelompok": "chromium",
 "kasus": "Q13 dua tab: tab kedua tidak menimpa, tersedia salinan",
 "status": "PASS",
-"ms": 2216
+"ms": 2532
 },
 {
 "kelompok": "chromium",
 "kasus": "Q14 cadangan buruk tidak mengubah proyek aktif",
 "status": "PASS",
-"ms": 3054
+"ms": 2938
 },
 {
 "kelompok": "chromium",
 "kasus": "Q16 unduhan identik, .md identik, clipboard ditolak, tekan ganda satu berkas",
 "status": "PASS",
-"ms": 4066
+"ms": 2826
 },
 {
 "kelompok": "chromium",
 "kasus": "F10 revisi setelah ekspor menandai hasil lama dan mempertahankan engine",
 "status": "PASS",
-"ms": 8333
+"ms": 2908
 },
 {
 "kelompok": "chromium",
 "kasus": "Q20 CTA tanpa muatan dan tanpa permintaan luar sebelum ditekan",
 "status": "PASS",
-"ms": 1933
+"ms": 1932
 },
 {
 "kelompok": "chromium",
 "kasus": "Q21 cadangan diunduh dan dibuka sebagai salinan setara",
 "status": "PASS",
-"ms": 2337
+"ms": 1767
 },
 {
 "kelompok": "chromium",
 "kasus": "Q23 gambar gagal: isian tetap, uraian teks memungkinkan memilih",
 "status": "PASS",
-"ms": 1775
+"ms": 1622
 },
 {
 "kelompok": "chromium",
 "kasus": "Q24 hapus proyek menuntut nama dan tidak menyentuh proyek lain",
 "status": "PASS",
-"ms": 3774
+"ms": 1952
 },
 {
 "kelompok": "chromium",
 "kasus": "Q31 hanya satu identitas pada DOM, metadata dan ekspor",
 "status": "PASS",
-"ms": 2037
+"ms": 1584
 },
 {
 "kelompok": "chromium",
 "kasus": "masukan HTML tampil sebagai teks dan tidak dijalankan",
 "status": "PASS",
-"ms": 4358
+"ms": 1630
 },
 {
 "kelompok": "chromium",
 "kasus": "tahap terkunci mengarah ke prasyarat dengan keterangan",
 "status": "PASS",
-"ms": 634
+"ms": 568
+},
+{
+"kelompok": "chromium",
+"kasus": "server rilis mengirim seluruh header keamanan",
+"status": "PASS",
+"ms": 21
 },
 {
 "kelompok": "chromium",
 "kasus": "pemasangan pada subpath",
 "status": "PASS",
-"ms": 761
+"ms": 752
 },
 {
 "kelompok": "chromium",
 "kasus": "24 desain pada 320 px: nomor tepat dan tanpa gulir mendatar",
 "status": "PASS",
-"ms": 8932
+"ms": 7543
 },
 {
 "kelompok": "chromium",
 "kasus": "24 desain pada 390 px: nomor tepat dan tanpa gulir mendatar",
 "status": "PASS",
-"ms": 9477
+"ms": 7417
 },
 {
 "kelompok": "chromium",
 "kasus": "24 desain pada 768 px: nomor tepat dan tanpa gulir mendatar",
 "status": "PASS",
-"ms": 9608
+"ms": 7239
 },
 {
 "kelompok": "chromium",
 "kasus": "24 desain pada 1024 px: nomor tepat dan tanpa gulir mendatar",
 "status": "PASS",
-"ms": 8317
+"ms": 7817
 },
 {
 "kelompok": "chromium",
 "kasus": "24 desain pada 1440 px: nomor tepat dan tanpa gulir mendatar",
 "status": "PASS",
-"ms": 8781
+"ms": 8252
 },
 {
 "kelompok": "chromium",
 "kasus": "§12 disusun penuh lewat UI, diunduh sama dengan golden, lalu dibuka ulang",
 "status": "PASS",
-"ms": 35966
+"ms": 14662
 },
 {
 "kelompok": "chromium",
 "kasus": "Q25 pengantar, identitas dan tautan lompat mendahului tujuan pada desktop dan ponsel",
 "status": "PASS",
-"ms": 1637
+"ms": 1357
 },
 {
 "kelompok": "chromium",
 "kasus": "Q26 tombol + dan − utama serta per bab",
 "status": "PASS",
-"ms": 4555
+"ms": 1648
 },
 {
 "kelompok": "chromium",
 "kasus": "Q27 tautan bab 19, kembali, buka dan tutup semua tanpa memuat ulang",
 "status": "PASS",
-"ms": 4063
+"ms": 1130
 },
 {
 "kelompok": "chromium",
 "kasus": "Q28 lewati bacaan, kembali ke metodologi, lalu ke isian terakhir",
 "status": "PASS",
-"ms": 9424
+"ms": 7468
 },
 {
 "kelompok": "chromium",
 "kasus": "Q29 membaca di antara dua ekspor tidak mengubah revisi, undo atau byte",
 "status": "PASS",
-"ms": 5140
+"ms": 1876
 },
 {
 "kelompok": "chromium",
 "kasus": "Q30 seluruh naskah: 21 bab, 7 format, 5 latihan, penutup, tabel dan kode",
 "status": "PASS",
-"ms": 403
+"ms": 329
 },
 {
 "kelompok": "chromium",
 "kasus": "Q34 simbol gagal dan editor gagal tetap menyisakan nama serta bacaan",
 "status": "PASS",
-"ms": 1357
+"ms": 1346
 },
 {
 "kelompok": "chromium",
 "kasus": "bacaan terbuka tanpa JavaScript",
 "status": "PASS",
-"ms": 763
+"ms": 497
 },
 {
 "kelompok": "a11y",
 "kasus": "axe dan ukuran sentuh sepanjang alur, desktop",
 "status": "PASS",
-"ms": 16419
+"ms": 15715
 },
 {
 "kelompok": "a11y",
 "kasus": "axe dan ukuran sentuh sepanjang alur, ponsel",
 "status": "PASS",
-"ms": 16368
+"ms": 15394
 },
 {
 "kelompok": "a11y",
 "kasus": "axe pada seluruh bacaan terbuka",
 "status": "PASS",
-"ms": 5898
+"ms": 5559
 },
 {
 "kelompok": "a11y",
 "kasus": "Q18 alur dari tujuan sampai menulis fungsi hanya dengan keyboard",
 "status": "PASS",
-"ms": 4511
+"ms": 4588
 },
 {
 "kelompok": "a11y",
 "kasus": "menu tertutup dengan Escape, dialog mengembalikan fokus ke pemicu",
 "status": "PASS",
-"ms": 1910
+"ms": 1708
 },
 {
 "kelompok": "a11y",
 "kasus": "Q32 zoom 200%, lebar 320 dan gerak terbatas",
 "status": "PASS",
-"ms": 5047
+"ms": 5130
 },
 {
 "kelompok": "a11y",
 "kasus": "tombol Lanjut tersedia saat tujuan diisi tanpa menggulir",
 "status": "PASS",
-"ms": 917
+"ms": 972
 },
 {
 "kelompok": "a11y",
 "kasus": "status simpan dibacakan singkat, bukan setiap ketukan",
 "status": "PASS",
-"ms": 2664
+"ms": 2827
 },
 {
 "kelompok": "perf",
 "kasus": "muat awal: LCP dan CLS, median lima kali",
 "status": "PASS",
-"ms": 13990
+"ms": 13959
 },
 {
 "kelompok": "perf",
 "kasus": "respons memilih desain, p95 dari 50 klik",
 "status": "PASS",
-"ms": 3962
+"ms": 3934
 },
 {
 "kelompok": "perf",
 "kasus": "proyek skala §8: buka bagian, periksa dan kompilasi",
 "status": "PASS",
-"ms": 29731
+"ms": 29177
 }
 ]
 }

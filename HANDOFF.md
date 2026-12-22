@@ -4,8 +4,8 @@
 
 | Hal | Nilai |
 |---|---|
-| Tahap terakhir yang terbukti | Implementasi dan uji otomatis lengkap. CI belum berjalan. |
-| Commit yang diuji | `896be05ee3640b85f295deef4e3d9337971e7fc7` |
+| Tahap terakhir yang terbukti | Implementasi dan uji otomatis lengkap. CI hijau di GitHub. |
+| Commit yang diuji | `3bfe4ae5672a51559234f77317819903180546ff` |
 | Repositori | `karlmarxtrading-cmyk/web-director`, publik, cabang kerja `feature/ui-ux-director-static` |
 | Host | Tidak ada. Tidak ada deployment yang pernah dibuat |
 | Perubahan lokal yang belum selesai | Tidak ada |
@@ -17,7 +17,7 @@
 |---|---|---|
 | M00–M08 | PASS | Baseline, fondasi, bacaan, alur pertama, visual, editor, engine, penyimpanan, keluaran |
 | M09 | BLOCKED | Uji otomatis lulus. Perangkat nyata dan pembaca layar belum |
-| M10 | FAIL | repo publik sementara syaratnya privat |
+| M10 | FAIL | Kode dan CI di GitHub, repo publik sementara syaratnya privat |
 | M11 | BLOCKED | Target Cloudflare dan izin deploy belum ada |
 | M12 | BLOCKED | Dokumen siap. Uji manusia dan penerimaan pemilik belum |
 
@@ -27,8 +27,9 @@ Yang tidak diperiksa: pengait deploy pada setelan repo (akses API ditolak dari l
 
 1. Tinjau dan gabungkan pull request.
 2. Putuskan: jadikan repo privat, atau ubah syarat GATE-07.
-3. Tentukan akun Cloudflare dan email yang boleh masuk, lalu mulai dari bagian 2 di [panduan rilis](docs/release-runbook.md).
-4. Jalankan satu putaran mandiri dengan [protokol uji](docs/uat/protokol.md).
+3. Hapus cabang `diagnosa/webkit`. Isinya hanya alur kerja sementara untuk mencari uji yang tidak stabil dan tidak perlu digabungkan.
+4. Tentukan akun Cloudflare dan email yang boleh masuk, lalu mulai dari bagian 2 di [panduan rilis](docs/release-runbook.md).
+5. Jalankan satu putaran mandiri dengan [protokol uji](docs/uat/protokol.md).
 
 ## Meneruskan pekerjaan
 

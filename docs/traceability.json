@@ -1644,8 +1644,7 @@
 "artifacts/1.0.0-rc.1/hasil-uji.json"
 ],
 "method": "uji otomatis",
-"status": "NOT_RUN",
-"blocker": "Menunggu GitHub Actions dengan Firefox dan WebKit."
+"status": "PASS"
 },
 {
 "id": "REQ-0105",
@@ -2339,8 +2338,7 @@
 "artifacts/1.0.0-rc.1/hasil-uji.json"
 ],
 "method": "uji otomatis",
-"status": "NOT_RUN",
-"blocker": "Menunggu GitHub Actions dengan Firefox dan WebKit."
+"status": "PASS"
 },
 {
 "id": "REQ-0139",
@@ -2385,10 +2383,11 @@
 "HANDOFF.md"
 ],
 "cases": [],
-"evidence": [],
+"evidence": [
+"QA_REPORT.md"
+],
 "method": "tinjauan",
-"status": "NOT_RUN",
-"blocker": "Menunggu GitHub Actions dengan Firefox dan WebKit."
+"status": "PASS"
 },
 {
 "id": "REQ-0142",
@@ -2412,10 +2411,11 @@
 "HANDOFF.md"
 ],
 "cases": [],
-"evidence": [],
+"evidence": [
+"QA_REPORT.md"
+],
 "method": "tinjauan",
-"status": "NOT_RUN",
-"blocker": "Menunggu GitHub Actions dengan Firefox dan WebKit."
+"status": "PASS"
 },
 {
 "id": "REQ-0144",
@@ -2438,10 +2438,11 @@
 "HANDOFF.md"
 ],
 "cases": [],
-"evidence": [],
+"evidence": [
+"QA_REPORT.md"
+],
 "method": "tinjauan",
-"status": "NOT_RUN",
-"blocker": "Menunggu GitHub Actions dengan Firefox dan WebKit."
+"status": "PASS"
 },
 {
 "id": "REQ-0146",
@@ -6009,10 +6010,11 @@
 ".github/workflows/ci.yml"
 ],
 "cases": [],
-"evidence": [],
+"evidence": [
+"QA_REPORT.md"
+],
 "method": "tinjauan",
-"status": "NOT_RUN",
-"blocker": "Menunggu GitHub Actions dengan Firefox dan WebKit."
+"status": "PASS"
 },
 {
 "id": "REQ-0355",
@@ -6934,8 +6936,7 @@
 "artifacts/1.0.0-rc.1/hasil-uji.json"
 ],
 "method": "uji otomatis",
-"status": "NOT_RUN",
-"blocker": "Menunggu GitHub Actions dengan Firefox dan WebKit."
+"status": "PASS"
 },
 {
 "id": "REQ-0402",
@@ -8246,7 +8247,7 @@
 "covers": [
 "REQ-0104"
 ],
-"status": "NOT_RUN"
+"status": "PASS"
 },
 {
 "id": "AC-0050",
@@ -8511,7 +8512,7 @@
 "REQ-0137",
 "REQ-0138"
 ],
-"status": "NOT_RUN"
+"status": "PASS"
 },
 {
 "id": "AC-0083",
@@ -8535,7 +8536,7 @@
 "covers": [
 "REQ-0141"
 ],
-"status": "NOT_RUN"
+"status": "PASS"
 },
 {
 "id": "AC-0086",
@@ -8551,7 +8552,7 @@
 "covers": [
 "REQ-0143"
 ],
-"status": "NOT_RUN"
+"status": "PASS"
 },
 {
 "id": "AC-0088",
@@ -8567,7 +8568,7 @@
 "covers": [
 "REQ-0145"
 ],
-"status": "NOT_RUN"
+"status": "PASS"
 },
 {
 "id": "AC-0090",
@@ -9966,7 +9967,7 @@
 "REQ-0353",
 "REQ-0354"
 ],
-"status": "NOT_RUN"
+"status": "PASS"
 },
 {
 "id": "AC-0260",
@@ -10223,7 +10224,7 @@
 "covers": [
 "REQ-0401"
 ],
-"status": "NOT_RUN"
+"status": "PASS"
 },
 {
 "id": "AC-0290",
@@ -11123,7 +11124,7 @@
 {
 "id": "Q02",
 "requirement": "REQ-0401",
-"status": "NOT_RUN"
+"status": "PASS"
 },
 {
 "id": "Q03",
