@@ -17,7 +17,8 @@ export function parseHeaders(text) {
   return rules
 }
 
-export function serve({ root = fileURLToPath(new URL('../dist', import.meta.url)), port = 4173, host = '127.0.0.1', base = '/' } = {}) {
+/** omit melewatkan header tertentu, hanya untuk mengatasi batas alat uji. */
+export function serve({ omit = '', root = fileURLToPath(new URL('../dist', import.meta.url)), port = 4173, host = '127.0.0.1', base = '/' } = {}) {
   const rules = parseHeaders(readFileSync(join(root, '_headers'), 'utf8'))
   const server = createServer((req, res) => {
     let path
@@ -25,7 +26,7 @@ export function serve({ root = fileURLToPath(new URL('../dist', import.meta.url)
     if (!['GET', 'HEAD'].includes(req.method)) { res.writeHead(405).end(); return }
     if (!path.startsWith(base)) { res.writeHead(404).end('Tidak ditemukan'); return }
     path = `/${path.slice(base.length)}`
-    for (const r of rules) if (r.path === path || (r.path.endsWith('*') && path.startsWith(r.path.slice(0, -1)))) for (const [k, v] of r.headers) res.setHeader(k, v)
+    for (const r of rules) if (r.path === path || (r.path.endsWith('*') && path.startsWith(r.path.slice(0, -1)))) for (const [k, v] of r.headers) if (k !== omit) res.setHeader(k, v)
     const file = normalize(join(root, path.endsWith('/') ? `${path}index.html` : path))
     let size
     try { if (!file.startsWith(root + sep) || file.endsWith(`${sep}_headers`) || !statSync(file).isFile()) throw new Error('404'); size = statSync(file).size } catch { res.setHeader('Content-Type', 'text/plain; charset=utf-8'); res.writeHead(404).end('Tidak ditemukan'); return }
@@ -43,6 +44,6 @@ export function serve({ root = fileURLToPath(new URL('../dist', import.meta.url)
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const port = Number(process.env.PORT ?? 4173)
   const base = process.env.BASE ?? '/'
-  await serve({ port, base })
+  await serve({ port, base, omit: process.env.OMIT_HEADER })
   console.log(`UI/UX DIRECTOR tersedia di http://127.0.0.1:${port}${base}`)
 }

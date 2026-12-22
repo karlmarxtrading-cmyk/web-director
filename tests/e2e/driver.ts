@@ -98,9 +98,9 @@ export async function read(d: { path(): Promise<string>; suggestedFilename(): st
 export const sansRevision = (s: string): string => s.replace(/^\| Revisi \| \d+ \|$/m, '| Revisi | - |')
 
 /** Menjalankan server dist terpisah pada porta bebas. */
-export async function ownServer(base = '/'): Promise<{ server: Server; url: string }> {
+export async function ownServer(browserName: string, base = '/'): Promise<{ server: Server; url: string }> {
   // @ts-expect-error skrip server ditulis dalam JavaScript
   const { serve } = (await import('../../scripts/serve-dist.mjs')) as { serve: (o: object) => Promise<Server> }
-  const server = await serve({ port: 0, base })
+  const server = await serve({ port: 0, base, omit: browserName === 'firefox' ? 'Cross-Origin-Opener-Policy' : '' })
   return { server, url: `http://127.0.0.1:${(server.address() as { port: number }).port}${base}` }
 }

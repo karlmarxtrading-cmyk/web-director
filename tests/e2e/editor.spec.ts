@@ -139,7 +139,7 @@ test('Q09 satu halaman tanpa engine', async ({ page }) => {
 
 test('Q11 dan Q33 luring setelah persiapan: desain baru, bab baru, ekspor tanpa permintaan', async ({ browser, browserName }) => {
   // Server sendiri dimatikan sungguhan, sehingga setiap permintaan yang tersisa pasti gagal.
-  const { server, url } = await ownServer()
+  const { server, url } = await ownServer(browserName)
   const context = await browser.newContext()
   const page = await context.newPage()
   await page.goto(url)
@@ -346,8 +346,15 @@ test('tahap terkunci mengarah ke prasyarat dengan keterangan', async ({ page }) 
   await expect(page.locator('#hasil')).toHaveCount(0)
 })
 
-test('pemasangan pada subpath', async ({ browser }) => {
-  const { server: s, url } = await ownServer('/lab/alat/')
+test('server rilis mengirim seluruh header keamanan', async ({ request }) => {
+  const h = (await request.get('http://127.0.0.1:4173/')).headers()
+  expect(h['content-security-policy']).toContain("script-src 'self'")
+  expect(h['content-security-policy']).toContain("object-src 'none'")
+  expect([h['cross-origin-opener-policy'], h['x-content-type-options'], h['referrer-policy'], h['x-frame-options']]).toEqual(['same-origin', 'nosniff', 'no-referrer', 'DENY'])
+})
+
+test('pemasangan pada subpath', async ({ browser, browserName }) => {
+  const { server: s, url } = await ownServer(browserName, '/lab/alat/')
   const page = await browser.newPage()
   const bad: string[] = []
   page.on('response', (r) => { if (r.status() >= 400) bad.push(r.url()) })
