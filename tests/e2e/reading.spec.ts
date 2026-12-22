@@ -57,6 +57,7 @@ test('Q27 tautan bab 19, kembali, buka dan tutup semua tanpa memuat ulang', asyn
   await expect(page.getByRole('button', { name: /^Tutup bab 20,/ })).toBeFocused()
   await page.goBack()
   await expect(page.getByRole('button', { name: /^Tutup bab 19,/ })).toBeFocused()
+  await expect(page.locator('#bab-19 h3')).toBeInViewport()
   const entries = await page.evaluate(() => history.length)
   await page.getByRole('button', { name: 'Buka semua bab' }).click()
   await expect(page.locator('section.chapter h3 > button[aria-expanded="true"]')).toHaveCount(22)
