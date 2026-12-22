@@ -24,6 +24,6 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - run: npx playwright install --with-deps webkit
+      - run: npx playwright install --with-deps firefox
       - run: npm run build
-      - run: npx playwright test --project=webkit
+      - run: npx playwright test --project=firefox

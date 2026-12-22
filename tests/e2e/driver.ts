@@ -11,7 +11,14 @@ export class Editor {
   constructor(page: Page) { this.page = page }
 
   async open(hash = ''): Promise<this> {
-    await this.page.goto(`./${hash}`)
+    const log: string[] = []
+    const t0 = Date.now()
+    for (const k of ['request', 'requestfinished', 'requestfailed'] as const) this.page.on(k, (r) => log.push(`${Date.now() - t0} ${k} ${r.url().slice(-40)}`))
+    for (const k of ['domcontentloaded', 'load'] as const) this.page.on(k, () => log.push(`${Date.now() - t0} ${k}`))
+    try { await this.page.goto(`./${hash}`, { timeout: 40_000 }) } catch (e) {
+      const state = await Promise.race([this.page.evaluate(() => `${document.readyState} ${location.href} ${performance.getEntriesByType('resource').length}`), new Promise((ok) => setTimeout(() => ok('evaluate macet'), 5000))])
+      throw new Error(`DIAG ${String(state)}\nDIAG ${log.join('\nDIAG ')}\n${String(e)}`)
+    }
     await expect(this.page.locator('#f-purpose, #judul-lanjut').first()).toBeVisible()
     return this
   }
