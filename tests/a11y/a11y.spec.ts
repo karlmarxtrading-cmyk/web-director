@@ -73,6 +73,8 @@ test('Q18 alur dari tujuan sampai menulis fungsi hanya dengan keyboard', async (
   }
   await to(/^Lewati ke penyusun/)
   await page.keyboard.press('Enter')
+  // Fokus pindah setelah browser memproses jangkar. Tab berikutnya baru bermakna sesudah itu.
+  await expect(page.locator('#judul-tujuan')).toBeFocused()
   await to(/^Ceritakan apa yang dilakukan/)
   await page.keyboard.type('Siswa berlatih pecahan.')
   await to(/^Lanjut$/)
